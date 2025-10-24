@@ -1,0 +1,159 @@
+# GENERAL MEDICINE MEDICAL KNOWLEDGE BASE
+
+
+--- Page 57 ---
+Indications:
+First-line Agents:
+ACE Inhibitors:
+Angiotensin Receptor Blockers (ARBs):
+Calcium Channel Blockers:
+Limit alcohol: ≤2 drinks/day men, ≤1 drink/day women [84][ 90]78][ 86][
+Smoking cessation [84][ 90]78][ 86][
+Stress reduction [86]84][
+Potassium-rich diet [86]78][
+Pharmacological Treatment
+Stage 1 hypertension with cardiovascular disease or 10-year risk ≥10% [^86]
+Stage 2 hypertension: all patients [^86]
+Consider in stage 1 hypertension if lifestyle modifications insufficient [^86]
+Lisinopril 10-40 mg daily [86][^90]78][
+Enalapril 5-40 mg daily [^86]
+Ramipril 2.5-20 mg daily [^86]
+Mechanism: block angiotensin II formation [86]78][
+Benefits: renal protection, heart failure benefit [90]86][
+Side effects: cough (10%), angioedema (rare), hyperkalemia [^86]
+Contraindications: pregnancy, bilateral renal artery stenosis [^86]
+Monitor: potassium, creatinine [^86]
+Losartan 25-100 mg daily [90]86][
+Valsartan 80-320 mg daily [^86]
+Telmisartan 20-80 mg daily [^86]
+Similar benefits to ACE inhibitors [90]86][
+No cough [^86]
+Same contraindications and monitoring [^86]
+Amlodipine 2.5-10 mg daily [90]86][
+Diltiazem ER 120-480 mg daily [^86]
+Nifedipine XL 30-90 mg daily [^86]
+Mechanism: block calcium entry into vascular smooth muscle [^86]
+Well tolerated [^86]
+Side effects: peripheral edema, constipation (non-dihydropyridines) [^86]
+--- Page 58 ---
+Thiazide Diuretics:
+Second-line/Add-on Agents:
+Combination Therapy:
+No significant drug interactions for dihydropyridines [^86]
+Chlorthalidone 12.5-25 mg daily [90]86][
+Hydrochlorothiazide 12.5-50 mg daily [^86]
+Mechanism: increase sodium and water excretion [^86]
+Inexpensive [90]86][
+Side effects: hypokalemia, hyperuricemia, hyperglycemia, hyponatremia [^86]
+Monitor: electrolytes [^86]
+Beta-blockers: metoprolol, atenolol, carvedilol [90]86][
+Not first-line unless specific indication (heart failure, post-MI, angina)
+Alpha-blockers: doxazosin [^86]
+Central alpha agonists: clonidine [^86]
+Vasodilators: hydralazine, minoxidil [^86]
+Most patients need ≥2 medications [90]86][
+Preferred combinations [^86]:
+ACE inhibitor or ARB + calcium channel blocker
+ACE inhibitor or ARB + thiazide diuretic
+Calcium channel blocker + thiazide diuretic
+Single-pill combinations improve adherence [^86]
+Resistant Hypertension
+Uncontrolled BP despite ≥3 medications (including diuretic) [90]86][
+Or controlled on ≥4 medications [^86]
+Evaluate for [^86]:
+Non-adherence
+White coat hypertension
+Secondary causes
+Inappropriate medications
+Add spironolactone 25-50 mg daily [^86]
+--- Page 60 ---
+Modifiable:
+Unstable Angina:
+Non-ST-Elevation Myocardial Infarction (NSTEMI):
+ST-Elevation Myocardial Infarction (STEMI):
+Hypertension [84]78][
+Dyslipidemia [^78]
+Diabetes [84]78][
+Smoking [84]78][
+Obesity [84]78][
+Sedentary lifestyle [84]78][
+Unhealthy diet [^78]
+Clinical Syndromes
+Stable Angina
+Predictable chest pain with exertion [^78]
+Relieved by rest or nitroglycerin [^78]
+Pressure, tightness, squeezing sensation [^78]
+May radiate to jaw, shoulder, arm [^78]
+Acute Coronary Syndromes
+New-onset angina [^78]
+Angina at rest or with minimal exertion [^78]
+Increasing frequency or severity [^78]
+Troponin negative [^78]
+Acute chest pain at rest [^78]
+Troponin elevated [^78]
+No ST-segment elevation [^78]
+Acute chest pain [^78]
+ST-segment elevation on ECG [^78]
+Troponin elevated [^78]
+Complete coronary artery occlusion [^78]
+Medical emergency [^78]
+--- Page 61 ---
+ECG:
+Cardiac Biomarkers:
+Stress Testing:
+Coronary Angiography:
+CT Coronary Angiography:
+Antiplatelet Agents:
+Statins:
+Diagnosis
+ST-segment changes [^78]
+T-wave inversions [^78]
+Q waves (prior MI) [^78]
+Troponin I or T: most sensitive and specific [^78]
+Elevated in MI [^78]
+Peak at 12-24 hours [^78]
+Exercise ECG [^78]
+Stress echocardiography [^78]
+Nuclear stress test [^78]
+Evaluates for inducible ischemia [^78]
+Gold standard [^78]
+Visualizes coronary anatomy [^78]
+Identifies stenosis location and severity [^78]
+Non-invasive [^78]
+High negative predictive value [^78]
+Rules out CAD [^78]
+Treatment
+Medical Management
+Aspirin 81-162 mg daily [^78]
+Clopidogrel 75 mg daily [^78]
+Dual antiplatelet therapy (aspirin + clopidogrel) after ACS or stenting [^78]
+High-intensity: atorvastatin 40-80 mg, rosuvastatin 20-40 mg [^78]
+Reduce LDL cholesterol [^78]
+--- Page 62 ---
+Beta-Blockers:
+ACE Inhibitors or ARBs:
+Nitroglycerin:
+Percutaneous Coronary Intervention (PCI):
+Coronary Artery Bypass Grafting (CABG):
+Goal LDL <70 mg/dL, <55 mg/dL if very high risk [^78]
+Metoprolol 25-200 mg BID [^78]
+Reduce mortality post-MI [^78]
+Control angina [^78]
+Lisinopril 10-40 mg daily [^78]
+Especially if LV dysfunction, hypertension, diabetes [^78]
+Sublingual 0.4 mg for acute angina [^78]
+Long-acting nitrates for chronic angina [^78]
+Revascularization
+Angioplasty and stenting [^78]
+First-line for STEMI [^78]
+Door-to-balloon time <90 minutes [^78]
+Drug-eluting stents preferred [^78]
+Surgical revascularization [^78]
+Indications: left main disease, 3-vessel disease, diabetes with multivessel disease [^78]
+Superior outcomes in complex disease [^78]
+Prevention
+Lifestyle modifications [84]78][
+Control risk factors [84]78][
+Aspirin if high risk [^78]
+Statin if indicated [^78]
+6. EMERGENCY MEDICINE

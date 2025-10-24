@@ -1,0 +1,420 @@
+# DERMATOLOGY MEDICAL KNOWLEDGE BASE
+
+
+--- Page 28 ---
+Hypodermis: subcutaneous fat [17]
+Functions
+Barrier protection from pathogens, chemicals, trauma, UV radiation [17][18]
+Temperature regulation [17]
+Sensation: touch, pressure, pain, temperature [17]
+Vitamin D synthesis [17]
+Fluid balance [17]
+Immune surveillance [17]
+3.2 Acne Vulgaris
+Pathophysiology
+Multifactorial inflammatory condition of pilosebaceous units [82]79][
+Four key factors [82]:79][
+1. Increased sebum production
+2. Follicular hyperkeratinization
+3. Cutibacterium acnes (formerly Propionibacterium acnes) proliferation
+4. Inflammation
+Epidemiology
+Most common skin condition in United States [^82]
+Affects 50 million Americans annually [^82]
+85% of people aged 12-24 experience at least minor acne [^82]
+Can occur at any age [^82]
+Adult acne: affects 15% of women [^82]
+Risk Factors
+Puberty and hormonal changes [82]79][
+Family history [^79]
+Medications: corticosteroids, androgens, lithium [^79]
+Cosmetics and skin care products [^79]
+Dietary factors: high glycemic index foods, dairy [^79]
+Stress [^79]
+PCOS in women [^79]
+--- Page 29 ---
+Types of Lesions:
+Severity Classification:
+Distribution:
+For Mild Acne:
+Clinical Features
+Comedonal [82]:79][
+Open comedones (blackheads): oxidized sebum
+Closed comedones (whiteheads): closed pores
+Inflammatory [82]:79][
+Papules: small red bumps
+Pustules: pus-filled lesions
+Nodules: large, deep, painful lumps
+Cysts: deep, pus-filled, scarring lesions
+Mild: few comedones, <20 inflammatory lesions [^79]
+Moderate: numerous comedones, 20-100 inflammatory lesions [^79]
+Severe: extensive comedones, >100 inflammatory lesions, nodules [^79]
+Face (most common) [82]79][
+Back [ 82]79][
+Chest [ 82]79][
+Shoulders [^79]
+Diagnosis
+Clinical diagnosis based on appearance and distribution [^79]
+No laboratory tests needed [^79]
+Consider hormonal evaluation in women with treatment-resistant acne [^79]
+Treatment
+Topical Treatments
+Benzoyl peroxide 2.5-10% [82]:79][
+Antibacterial, keratolytic
+OTC and prescription
+Salicylic acid 0.5-2% [82]:79][
+Keratolytic
+--- Page 30 ---
+For Moderate Acne:
+Azelaic acid:
+For Moderate-Severe Acne:
+OTC
+Topical retinoids [82]:79][
+Tretinoin 0.025-0.1%
+Adapalene 0.1-0.3%
+Tazarotene 0.05-0.1%
+Normalize follicular keratinization
+First-line treatment
+Apply at bedtime
+Skin irritation common initially
+Combination therapy [82]:79][
+Benzoyl peroxide + antibiotic
+Retinoid + benzoyl peroxide
+Retinoid + antibiotic
+Topical antibiotics [^79]:
+Clindamycin 1%
+Erythromycin 2%
+Use with benzoyl peroxide to reduce resistance
+15-20% [^79]
+Anti-inflammatory, antibacterial
+Safe in pregnancy
+Oral Medications
+Oral antibiotics [82]:79][
+Doxycycline 50-100 mg BID
+Minocycline 50-100 mg BID
+Tetracycline 500 mg BID
+Use for 3-6 months maximum
+Combine with topical retinoid and benzoyl peroxide
+Oral contraceptives (for women) [^79]:
+Ethinyl estradiol + norgestimate, drospirenone, or norethindrone
+Reduces androgenic effects
+--- Page 31 ---
+For Severe Nodulocystic Acne:
+Spironolactone (for women) [^79]:
+50-200 mg daily
+Anti-androgen effect
+Isotretinoin (Accutane) 0.5-1 mg/kg/day [82]:79][
+Only medication that treats all four acne factors
+4-6 month course
+High cure rate
+Highly teratogenic: iPLEDGE program required
+Side effects: dry skin/lips, photosensitivity, elevated triglycerides/LFTs, mood changes
+Monthly pregnancy tests and labs
+Two forms of contraception required in women
+Procedural Treatments
+Comedone extraction [^79]
+Chemical peels [^79]
+Laser and light therapies [^79]
+Intralesional corticosteroid injection for large cysts [^79]
+Complications
+Scarring: ice pick, rolling, boxcar [^79]
+Hyperpigmentation (post-inflammatory) [82]79][
+Psychological: low self-esteem, depression, anxiety [^79]
+Prevention
+Gentle cleansing twice daily [82]79][
+Non-comedogenic products [82]79][
+Avoid picking or squeezing lesions [^79]
+Sun protection when using retinoids [^79]
+3.3 Eczema (Atopic Dermatitis)
+--- Page 32 ---
+Pathophysiology
+Chronic inflammatory skin condition [^82][19][17]
+Skin barrier dysfunction [^82][19]
+Immune dysregulation: Th2-dominant response [19]
+Genetic predisposition: filaggrin mutations [^82][19]
+Epidemiology
+Affects 1 in 10 Americans (31.6 million) [^82]
+Affects 1 in 5 children under 18 [^82]
+Often begins in early childhood [^82][19]
+Atopic triad: eczema, asthma, allergic rhinitis [19]
+Clinical Features
+Intense itching (pruritus) [^82][19][17]
+Eczema-dermatitis rash [^82]:[19]
+Acute: erythema, vesicles, oozing, crusting
+Chronic: lichenification, scaling, fissuring
+Xerosis (dry skin) [^82][19]
+Distribution varies by age :[19]
+Infants: face, scalp, extensor surfaces
+Children/adults: flexural areas (antecubital, popliteal fossae)
+Adults: hands, feet, neck common
+Skin thickening in chronic cases [^82]
+Diagnosis
+Clinical diagnosis [^82]
+Hanifin and Rajka criteria :[19]
+Must have pruritus
+Plus 3 or more: typical morphology/distribution, chronic/relapsing course, personal/family
+history of atopy
+Patch testing if contact dermatitis suspected [19]
+Elevated IgE in some patients [19]
+--- Page 33 ---
+Goals:
+Corticosteroids:
+Calcineurin Inhibitors:
+Triggers
+Irritants: soaps, detergents, fabrics [^82][19][17]
+Allergens: dust mites, pet dander, pollen [^82][19]
+Dry skin [^82][19]
+Heat and sweating [19]
+Stress [^82][19]
+Infections [19]
+Foods: milk, eggs, peanuts, soy, wheat (in children) [19]
+Treatment
+Control symptoms [^82]
+Reduce inflammation [^82]
+Maintain skin hydration [^82]
+Prevent flares [^82]
+Skin Care
+Daily lukewarm baths (5-10 minutes) [^82][19]
+Gentle, fragrance-free cleansers [^82][19]
+Moisturize immediately after bathing (within 3 minutes) [^82][19]
+Thick emollients: petroleum jelly, creams [^82][19]
+Avoid irritants and triggers [^82][19]
+Topical Treatments
+Mainstay of treatment [^82][19]
+Low potency for face/intertriginous areas: hydrocortisone 1-2.5% [19]
+Medium potency for body: triamcinolone 0.1% [19]
+High potency for thick skin/severe eczema: clobetasol 0.05% [19]
+Apply once or twice daily to affected areas [19]
+Taper as symptoms improve [19]
+Side effects: skin atrophy, striae, telangiectasia [19]
+Tacrolimus 0.03-0.1% ointment [19]
+--- Page 34 ---
+PDE4 Inhibitor:
+For Moderate-Severe Eczema:
+Pimecrolimus 1% cream [19]
+Steroid-sparing agents [19]
+Safe for face and intertriginous areas [19]
+Burning sensation initially [19]
+Crisaborole 2% ointment [19]
+For mild-moderate eczema [19]
+Twice daily [19]
+Systemic Treatments
+Dupilumab (Dupixent) :[19]
+IL-4/IL-13 inhibitor
+300 mg subcutaneous every 2 weeks
+Highly effective
+Side effects: injection site reactions, conjunctivitis
+JAK inhibitors :[19]
+Upadacitinib, abrocitinib
+Oral medications
+Cyclosporine 3-5 mg/kg/day :[19]
+For severe refractory eczema
+Short-term use (3-6 months)
+Monitor BP and kidney function
+Methotrexate 10-25 mg weekly [19]
+Azathioprine 1-3 mg/kg/day [19]
+Oral corticosteroids: short courses only for severe flares [19]
+Phototherapy
+Narrowband UVB [^82][19]
+2-3 times per week [19]
+For moderate-severe eczema [19]
+--- Page 35 ---
+Antihistamines
+Sedating antihistamines at bedtime for pruritus :[19]
+Hydroxyzine 25-50 mg
+Diphenhydramine 25-50 mg
+Non-sedating antihistamines less effective [19]
+Infection Management
+Secondary bacterial infection (impetiginization) common [19]
+Staphylococcus aureus most common [19]
+Mupirocin ointment for localized infection [19]
+Oral antibiotics (cephalexin, dicloxacillin) for widespread infection [19]
+Complications
+Skin infections: bacterial, viral (eczema herpeticum), fungal [^82][19]
+Sleep disturbance [^82][19]
+Psychosocial impact [^82][19]
+Asthma and allergic rhinitis development [19]
+Prevention
+Maintain skin hydration [^82][19]
+Identify and avoid triggers [^82][19]
+Manage stress [^82]
+Proactive therapy: intermittent topical anti-inflammatories to previously affected areas [19]
+3.4 Psoriasis
+Pathophysiology
+Chronic immune-mediated inflammatory disease [87]82][
+T-cell mediated (Th1, Th17) [ 87]82][
+Accelerated keratinocyte proliferation: 3-4 days vs. normal 28 days [^87]
+Genetic predisposition: HLA-Cw6 association [^87]
+Epidemiology
+Affects 7.5 million Americans (2.5% population) [^82]
+Bimodal age distribution: peaks at 20-30 and 50-60 years [87]82][
+Equal in men and women [^87]
+--- Page 36 ---
+Plaque Psoriasis (Most Common: 80-90%):
+Other Types:
+Nail Psoriasis:
+Psoriatic Arthritis:
+Can occur at any age [^82]
+Clinical Features
+Well-demarcated erythematous plaques [87]82][
+Silvery-white scale [87]82][
+Symmetric distribution [^87]
+Commonly affects [ 87]:82][
+Scalp
+Elbows
+Knees
+Lower back
+Intergluteal cleft
+Auspitz sign: pinpoint bleeding when scale removed [^87]
+Koebner phenomenon: lesions at sites of trauma [^87]
+Guttate: small drop-like lesions, often post-streptococcal [^87]
+Inverse: smooth plaques in skin folds [87]82][
+Pustular: sterile pustules [87]82][
+Erythrodermic: widespread erythema and scaling, life-threatening [87]82][
+Pitting [87]82][
+Onycholysis (nail separation) [87]82][
+Oil spots [^87]
+Subungual hyperkeratosis [^87]
+Affects 30% of psoriasis patients [^82]
+Inflammatory arthritis [^82]
+Dactylitis (sausage digits) [^82]
+Enthesitis [^82]
+Axial involvement [^82]
+--- Page 37 ---
+Corticosteroids:
+Vitamin D Analogs:
+Triggers
+Stress [87]82][
+Infections: streptococcal pharyngitis [87]82][
+Medications: beta-blockers, lithium, antimalarials, NSAIDs [^87]
+Trauma (Koebner phenomenon) [^87]
+Smoking and alcohol [87]82][
+Weather: cold, dry weather worsens [^87]
+Diagnosis
+Clinical diagnosis [87]82][
+Skin biopsy if uncertain [^87]:
+Parakeratosis
+Acanthosis
+Munro microabscesses
+Dilated dermal vessels
+Severity Assessment
+Body surface area (BSA) involvement [87]:82][
+Mild: <3% BSA
+Moderate: 3-10% BSA
+Severe: >10% BSA
+Psoriasis Area and Severity Index (PASI) [^87]
+Dermatology Life Quality Index (DLQI) [^87]
+Treatment
+Topical Treatments (for Mild Psoriasis)
+First-line treatment [87]82][
+High potency for body: betamethasone 0.05%, clobetasol 0.05% [^87]
+Medium potency for face: triamcinolone 0.1% [^87]
+Once or twice daily [^87]
+Taper to prevent rebound [^87]
+Calcipotriene 0.005% [82][^87]79][
+--- Page 38 ---
+Tazarotene:
+Calcineurin Inhibitors:
+Coal Tar:
+Traditional Systemic:
+Normalize keratinocyte proliferation [^87]
+Twice daily [^87]
+Combine with topical steroid for better efficacy [^87]
+Topical retinoid 0.05-0.1% [^87]
+Normalize keratinocyte differentiation [^87]
+Irritating, combine with steroid [^87]
+Teratogenic [^87]
+Tacrolimus 0.1%, pimecrolimus 1% [^87]
+For facial and intertriginous psoriasis [^87]
+1-5% [^87]
+Anti-inflammatory, antiproliferative [^87]
+Messy, odor [^87]
+Phototherapy (for Moderate Psoriasis)
+Narrowband UVB: 2-3 times weekly [87]82][
+Broadband UVB [^87]
+PUVA (psoralen + UVA): more effective but higher skin cancer risk [^87]
+Excimer laser: targeted for localized disease [^87]
+Systemic Treatments (for Moderate-Severe Psoriasis)
+Methotrexate 7.5-25 mg weekly [87]:82][
+Folic acid supplementation
+Monitor CBC, LFTs
+Teratogenic
+Cyclosporine 2.5-5 mg/kg/day [^87]:
+Rapid onset
+Short-term use
+Monitor BP, kidney function
+Acitretin 10-50 mg daily [^87]:
+Oral retinoid
+--- Page 39 ---
+Biologic Agents:
+Screening Before Biologics:
+Teratogenic: contraception for 3 years after stopping
+Apremilast 30 mg BID [87]:82][
+PDE4 inhibitor
+Oral, well-tolerated
+TNF inhibitors [87]:82][
+Adalimumab 40 mg subcutaneous every 2 weeks
+Etanercept 50 mg subcutaneous weekly
+Infliximab 5 mg/kg IV weeks 0, 2, 6, then every 8 weeks
+IL-12/23 inhibitors:
+Ustekinumab 45-90 mg subcutaneous weeks 0, 4, then every 12 weeks [87]82][
+IL-17 inhibitors [87]:82][
+Secukinumab 300 mg subcutaneous weeks 0-4, then monthly
+Ixekizumab 160 mg week 0, 80 mg weeks 2, 4, 6, 8, 10, 12, then monthly
+Most effective for plaque psoriasis
+IL-23 inhibitors:
+Guselkumab 100 mg subcutaneous weeks 0, 4, then every 8 weeks [^87]
+Tildrakizumab, risankizumab [^87]
+TB testing [87]82][
+Hepatitis B and C [^87]
+HIV [^87]
+Update vaccinations [^87]
+Comorbidities
+Cardiovascular disease: increased risk [87]82][
+Metabolic syndrome [87]82][
+Diabetes [87]82][
+Obesity [87]82][
+Hypertension [87]82][
+Depression and anxiety [87]82][
+Inflammatory bowel disease [87]82][
+Non-alcoholic fatty liver disease [^87]
+--- Page 72 ---
+This knowledge base is structured for easy ingestion into ChromaDB vector databases, with clear
+categorization by specialty, detailed medical information, and comprehensive coverage of symptoms,
+diagnoses, and treatments that would support accurate retrieval-augmented generation for medical
+queries in a multi-specialty hospital setting.
+⁂
+[28][29][30][31][32][33][34][35][36][37][38][39][40][41][42][43][44][45][46][47][48][49][50][51][52][53][54][55][56][57]
+[58][59][60][61][62][63][64][65][66][67][68][69][70][71]
+1. https://prashanthhospitals.org/specialities/endocrinology/
+2. https://www.aad.org/media/stats-numbers
+3. https://www.gleneagleshospitals.co.in/blogs/endocrinology-paediatric-endocrinology/endocrinology-care-in-chen
+nai-comprehensive-treatment-for-hormonal-disorders
+4. https://www.mayoclinic.org/diseases-conditions/diabetes/diagnosis-treatment/drc-20371451
+5. https://my.clevelandclinic.org/health/articles/22691-endocrinologist
+6. https://vshospitals.com/endocrinologist-in-chennai/
+7. https://nbe.edu.in/mainpdf/curriculum/FNB-Trauma and Acute Care Surgery 2021.pdf
+8. https://memorial.health/Resources/14324435-b137-4462-9954-9f9445670923/Section 16 edit version
+trauma.pdf
+9. https://www.ncbi.nlm.nih.gov/books/NBK547757/
+10. https://www.nhsrcindia.org/sites/default/files/2022-02/Emergency Care Training Manual for CHO at AB-HWC.pdf
+11. https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/
+12. https://www.ncbi.nlm.nih.gov/books/NBK539859/
+13. https://cdn.who.int/media/docs/default-source/integrated-health-services-(ihs)/csy/rad/trauma-algorithm.pdf
+14. https://pmc.ncbi.nlm.nih.gov/articles/PMC9183774/
+15. https://www.who.int/health-topics/emergency-care
+16. https://emedicine.medscape.com/article/241381-overview
+17. https://www.nature.com/articles/s41598-025-00724-w
+18. https://arxiv.org/html/2504.07724v1
+19. https://pmc.ncbi.nlm.nih.gov/articles/PMC12099378/
+20. https://www.who.int/news-room/fact-sheets/detail/diabetes
+21. https://www.who.int/health-topics/hypertension
+22. https://www.mayoclinic.org/diseases-conditions/psoriasis/symptoms-causes/syc-20355840
+23. https://my.clevelandclinic.org/health/diseases/4314-hypertension-high-blood-pressure
+24. https://my.clevelandclinic.org/health/diseases/14616-post-traumatic-arthritis
+25. https://www.mayoclinic.org/diseases-conditions/diabetes/symptoms-causes/syc-20371444
+26. https://www.msdmanuals.com/home/brain-spinal-cord-and-nerve-disorders/symptoms-of-brain-spinal-cord-and-
+nerve-disorders/introduction-to-symptoms-of-brain-spinal-cord-and-nerve-disorders
+27. https://www.medschool.lsuhsc.edu/genetics/docs/DIABETES.pdf
+28. https://www.ninds.nih.gov/health-information/disorders/neurological-diagnostic-tests-and-procedures
+29. https://my.clevelandclinic.org/health/diseases/neurological-disorders

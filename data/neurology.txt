@@ -1,0 +1,585 @@
+# NEUROLOGY MEDICAL KNOWLEDGE BASE
+
+
+--- Page 1 ---
+This document provides an extensive medical knowledge base covering six critical medical specialties
+for implementation in a Retrieval-Augmented Generation (RAG) system using ChromaDB. Each
+specialty contains comprehensive information including conditions, symptoms, diagnostic procedures,
+treatment protocols, medications, complications, and emergency management guidelines.
+Specialties Covered:
+Comprehensive Medical Knowledge Base for
+RAG-Based Multi-Specialty Hospital System
+Executive Summary
+1. Neurology (Brain and Nervous System)
+2. Orthopedics (Bones and Joints)
+3. Dermatology (Skin Conditions)
+4. Endocrinology (Diabetes and Hormones)
+5. General Medicine
+6. Emergency Medicine
+1. NEUROLOGY (Brain and Nervous System)
+1.1 Neurological Anatomy and Physiology
+Brain Structure
+The brain weighs approximately 1.4 kg (3 pounds) and contains 86 billion neurons [1]
+Cerebral cortex divided into frontal, parietal, temporal, and occipital lobes [1]
+Frontal lobe: executive functions, motor control, speech production (Broca's area), personality [2]
+Parietal lobe: sensory processing (touch, temperature, pain, proprioception) [2]
+Temporal lobe: auditory processing, language comprehension (Wernicke's area), memory [2]
+Occipital lobe: visual processing and interpretation [2]
+Cerebellum: movement coordination, balance, motor learning [1]
+Brainstem: midbrain, pons, medulla - controls vital functions (breathing, heart rate) [1]
+--- Page 2 ---
+Nervous System Function
+Central nervous system (CNS): brain and spinal cord [3]
+Peripheral nervous system (PNS): cranial nerves (12 pairs) and spinal nerves (31 pairs) [3]
+Autonomic nervous system: sympathetic and parasympathetic divisions [2]
+Neurons communicate via action potentials and neurotransmitters [1]
+Blood-brain barrier protects CNS from pathogens while allowing nutrient passage [1]
+Cerebrospinal fluid (CSF): 150 mL volume, produced at 500 mL/day rate [1]
+Circle of Willis provides collateral cerebral blood flow [1]
+Neurotransmitters
+Glutamate: primary excitatory neurotransmitter in CNS [1]
+GABA (gamma-aminobutyric acid): primary inhibitory neurotransmitter [1]
+Dopamine: motor control, reward, motivation, cognition [1]
+Serotonin: mood regulation, sleep, appetite [1]
+Acetylcholine: muscle activation, memory, learning [1]
+Norepinephrine: attention, arousal, stress response [1]
+1.2 Stroke
+Epidemiology and Classification
+Fifth leading cause of death in the United States [4]
+Leading cause of long-term disability [4][1]
+Ischemic stroke: 87% of all strokes (blood clot blocks artery) [4]
+Hemorrhagic stroke: 13% of strokes (blood vessel ruptures) [4]
+795,000 people have stroke annually in the US [4]
+Someone in US has stroke every 40 seconds [4]
+Stroke costs US $53 billion annually [4]
+Ischemic Stroke
+Types
+Thrombotic stroke: clot forms in artery supplying brain [4]
+Embolic stroke: clot forms elsewhere and travels to brain [4]
+Lacunar stroke: small vessel disease affecting deep brain structures [4]
+Cryptogenic stroke: unknown cause after extensive workup [4]
+--- Page 3 ---
+tPA Contraindications:
+Symptoms (FAST Assessment)
+Face drooping: uneven smile, facial weakness [5][4]
+Arm weakness: arm drift when both arms raised [5][4]
+Speech difficulty: slurred speech, unable to repeat simple sentence [5][4]
+Time to call 911: every minute counts [5][4]
+Additional symptoms: sudden confusion, vision problems, walking difficulty, severe headache [5]
+[4]
+Unilateral symptoms more common (affects one side of body) [4]
+Diagnosis
+Non-contrast CT scan: first-line to rule out hemorrhage [5][4]
+MRI with diffusion-weighted imaging: detects ischemia within minutes [5][4]
+CT or MR angiography: visualizes blood vessels, identifies occlusion [5][4]
+Carotid ultrasound: assesses carotid artery stenosis [5]
+Echocardiogram: identifies cardiac source of emboli [5]
+Blood tests: glucose, electrolytes, CBC, PT/INR, PTT, lipid panel [5]
+Continuous cardiac monitoring: detects atrial fibrillation [5]
+NIHSS Score
+National Institutes of Health Stroke Scale: 0-42 points [5]
+Assesses: consciousness, gaze, visual fields, facial palsy, motor function, ataxia, sensation,
+language, attention [5]
+Score 0: no stroke symptoms [5]
+Score 1-4: minor stroke [5]
+Score 5-15: moderate stroke [5]
+Score 16-20: moderate to severe stroke [5]
+Score 21-42: severe stroke [5]
+Acute Treatment
+IV Alteplase (tPA): 0.9 mg/kg (max 90 mg), 10% bolus, 90% over 60 minutes [5][4]
+Window: within 4.5 hours of symptom onset [5][4]
+Time is brain: 1.9 million neurons die per minute during stroke [5]
+Door-to-needle time goal: <60 minutes [5]
+Blood pressure must be <185/110 mmHg before tPA [5]
+--- Page 4 ---
+Causes:
+Hemorrhage on CT scan [5]
+Recent surgery (<14 days) [5]
+Recent stroke or head trauma (<3 months) [5]
+Active internal bleeding [5]
+Platelet count <100,000 [5]
+Glucose <50 mg/dL or >400 mg/dL [5]
+INR >1.7 or PT >15 seconds [5]
+Mechanical Thrombectomy
+Endovascular clot retrieval for large vessel occlusion [5][4]
+Window: up to 24 hours in selected patients [5]
+Best outcomes when combined with IV tPA [5]
+Used for anterior circulation occlusions (ICA, MCA) [5]
+TICI score measures reperfusion success [5]
+Complications
+Hemorrhagic transformation: 2-9% after tPA [5]
+Brain edema: peaks at 3-5 days [5]
+Seizures: 2-23% of stroke patients [5]
+Deep vein thrombosis and pulmonary embolism [5]
+Aspiration pneumonia [5]
+Urinary tract infection [5]
+Depression: affects 30-50% of survivors [5]
+Recurrent stroke: 3-10% within first year [5]
+Hemorrhagic Stroke
+Types
+Intracerebral hemorrhage (ICH): bleeding within brain parenchyma [3][4]
+Subarachnoid hemorrhage (SAH): bleeding in subarachnoid space [3][4]
+Intracerebral Hemorrhage
+Hypertension (most common): 60-70% of cases [3][4]
+Cerebral amyloid angiopathy: elderly patients [3]
+Anticoagulation therapy [3][4]
+--- Page 5 ---
+Symptoms:
+Diagnosis:
+Treatment:
+Causes:
+Symptoms:
+Arteriovenous malformations [3]
+Brain tumors [3]
+Drug use (cocaine, amphetamines) [3]
+Sudden severe headache [3][4]
+Nausea and vomiting [3]
+Altered consciousness [3][4]
+Focal neurological deficits [3]
+Seizures (more common than ischemic stroke) [3]
+Non-contrast CT: immediate identification of blood [3]
+CT angiography: spot sign predicts hematoma expansion [3]
+MRI: gradient echo or susceptibility-weighted imaging [3]
+Immediate blood pressure control: target SBP 140-160 mmHg [3][4]
+Reverse anticoagulation if present [3]
+Factor IX complex or prothrombin complex concentrate for warfarin [3]
+Idarucizumab for dabigatran [3]
+Andexanet alfa for factor Xa inhibitors [3]
+Neurosurgical consultation [3]
+ICP monitoring if GCS ≤8 [3]
+Possible surgical evacuation for large hematomas [3]
+Subarachnoid Hemorrhage
+Ruptured aneurysm: 85% of cases [3]
+Arteriovenous malformation: 10% [3]
+Unknown cause: 5% [3]
+Thunderclap headache: sudden onset, worst headache of life [3][4]
+Neck stiffness [3]
+Photophobia [3]
+Nausea and vomiting [3]
+Loss of consciousness [3]
+--- Page 6 ---
+Diagnosis:
+Hunt and Hess Grading:
+Treatment:
+Definition:
+ABCD2 Score (predicts stroke risk after TIA):
+Management:
+Seizures [3]
+Non-contrast CT: sensitivity 95% within 24 hours [3]
+Lumbar puncture: if CT negative and high suspicion [3]
+Xanthochromia: yellow CSF indicates SAH [3]
+CT or catheter angiography: identifies aneurysm [3]
+Grade 1: asymptomatic or mild headache [3]
+Grade 2: moderate to severe headache, nuchal rigidity [3]
+Grade 3: drowsiness, confusion, mild focal deficit [3]
+Grade 4: stupor, moderate to severe hemiparesis [3]
+Grade 5: deep coma, decerebrate posturing [3]
+Secure aneurysm: endovascular coiling or surgical clipping [3]
+Nimodipine: 60 mg every 4 hours for 21 days prevents vasospasm [3]
+Blood pressure management [3]
+Monitor for complications: rebleeding, vasospasm, hydrocephalus [3]
+Transient Ischemic Attack (TIA)
+Temporary neurological dysfunction from focal brain ischemia [5]
+Symptoms resolve within 24 hours (usually <1 hour) [5]
+No permanent damage on imaging [5]
+Warning sign: 15% risk of stroke within 3 months [5]
+Age ≥60 years: 1 point [5]
+Blood pressure ≥140/90: 1 point [5]
+Clinical features: unilateral weakness (2 points), speech impairment without weakness (1 point)
+[5]
+Duration: ≥60 minutes (2 points), 10-59 minutes (1 point) [5]
+Diabetes: 1 point [5]
+Score 0-3: low risk; 4-5: moderate risk; 6-7: high risk [5]
+Urgent evaluation within 24-48 hours [5]
+--- Page 7 ---
+Anticoagulation in Atrial Fibrillation:
+Imaging: MRI with diffusion-weighted imaging preferred [5]
+Vascular imaging: carotid ultrasound, CT/MR angiography [5]
+Cardiac workup: ECG, echocardiogram, cardiac monitoring [5]
+Start antiplatelet therapy immediately [5]
+Address modifiable risk factors [5]
+Stroke Prevention
+Primary Prevention
+Blood pressure control: target <140/90 mmHg [5]
+Diabetes management: HbA1c <7% [5]
+Lipid management: statin therapy for high-risk patients [5]
+Smoking cessation [5]
+Physical activity: 150 minutes moderate exercise weekly [5]
+Healthy diet: Mediterranean or DASH diet [5]
+Limit alcohol: ≤2 drinks/day men, ≤1 drink/day women [5]
+Weight management: BMI 18.5-24.9 kg/m² [5]
+Secondary Prevention
+Antiplatelet therapy: aspirin 81-325 mg daily [5]
+Clopidogrel 75 mg daily for aspirin-intolerant patients [5]
+Dual antiplatelet (aspirin + clopidogrel) for 21-90 days after minor stroke/TIA [5]
+Statin therapy: atorvastatin 80 mg or rosuvastatin 20 mg [5]
+Blood pressure control: target <130/80 mmHg [5]
+Anticoagulation for atrial fibrillation (warfarin or DOACs) [5]
+Carotid endarterectomy or stenting for symptomatic stenosis ≥70% [5]
+Patent foramen ovale closure in select patients [5]
+CHA2DS2-VASc score assesses stroke risk [5]
+CHF, Hypertension, Age ≥75 (2 points), Diabetes, Stroke/TIA (2 points), Vascular disease, Age
+65-74, Sex (female) [5]
+Score ≥2 in men or ≥3 in women: recommend anticoagulation [5]
+DOACs preferred over warfarin: apixaban, rivaroxaban, edoxaban, dabigatran [5]
+--- Page 8 ---
+Symptoms:
+1.3 Epilepsy and Seizures
+Definitions
+Seizure: abnormal excessive synchronous neuronal activity in brain [5][3]
+Epilepsy: ≥2 unprovoked seizures >24 hours apart [5]
+Or 1 unprovoked seizure with ≥60% recurrence risk [5]
+Status epilepticus: seizure ≥5 minutes or ≥2 seizures without full recovery [5]
+Classification of Seizures
+Focal Seizures
+Focal aware: consciousness preserved (formerly simple partial) [5]
+Focal impaired awareness: altered consciousness (formerly complex partial) [5]
+Focal to bilateral tonic-clonic: secondary generalization [5]
+Motor: jerking, twitching, automatisms [5]
+Sensory: tingling, visual/auditory hallucinations [5]
+Autonomic: sweating, flushing, pupil dilation [5]
+Psychic: déjà vu, fear, euphoria [5]
+Generalized Seizures
+Absence: brief loss of awareness, staring, eye fluttering (3-10 seconds) [5][3]
+Tonic-clonic: loss of consciousness, muscle stiffening, convulsions [5][3]
+Tonic: muscle stiffening [5]
+Atonic: sudden loss of muscle tone, drop attacks [5]
+Myoclonic: brief muscle jerks [5]
+Clonic: rhythmic jerking [5]
+Etiology
+Genetic: channelopathies, familial syndromes [5]
+Structural: stroke, trauma, tumor, malformation [5]
+Metabolic: electrolyte abnormalities, hypoglycemia, uremia [5]
+Infectious: meningitis, encephalitis, neurocysticercosis [5]
+Immune: autoimmune encephalitis [5]
+Unknown: cryptogenic epilepsy [5]
+--- Page 9 ---
+First-line medications:
+Absence seizures:
+Myoclonic seizures:
+Status Epilepticus Protocol:
+Diagnosis
+EEG (electroencephalography): detects abnormal electrical activity [5][3]
+Interictal EEG: epileptiform discharges between seizures [5]
+Ictal EEG: records actual seizure [5]
+Video EEG monitoring: correlates clinical and electrical findings [5]
+MRI brain: identifies structural abnormalities [5]
+Blood tests: electrolytes, glucose, CBC, toxicology [5]
+Lumbar puncture if infection suspected [5]
+Treatment
+Antiepileptic Drugs (AEDs)
+Levetiracetam 500-3000 mg/day: broad spectrum, well-tolerated [5]
+Lamotrigine 100-400 mg/day: broad spectrum, avoid with carbamazepine [5]
+Valproic acid 500-3000 mg/day: broad spectrum, teratogenic [5]
+Carbamazepine 400-1600 mg/day: focal seizures, enzyme inducer [5]
+Oxcarbazepine 600-2400 mg/day: fewer drug interactions than carbamazepine [5]
+Ethosuximide 500-1500 mg/day: first-line for childhood absence epilepsy [5]
+Valproic acid [5]
+Valproic acid [5]
+Levetiracetam [5]
+1. Lorazepam 0.1 mg/kg IV (4 mg) or diazepam 0.15 mg/kg IV (10 mg) [5]
+2. If persists: fosphenytoin 20 mg PE/kg IV or levetiracetam 60 mg/kg IV [5]
+3. If refractory: propofol, midazolam, or pentobarbital infusion [5]
+4. Continuous EEG monitoring [5]
+Surgical Options
+Temporal lobectomy: for mesial temporal sclerosis [5]
+Lesionectomy: removal of epileptogenic lesion [5]
+Corpus callosotomy: for drop attacks [5]
+--- Page 10 ---
+Motor Symptoms (Cardinal Signs):
+Hemispherectomy: for hemispheric epilepsy [5]
+Success rate 60-90% seizure-free for temporal lobectomy [5]
+Other Treatments
+Vagus nerve stimulation (VNS): 30-40% seizure reduction [5]
+Responsive neurostimulation (RNS): detects and stops seizures [5]
+Ketogenic diet: high fat, low carbohydrate [5]
+Modified Atkins diet: less restrictive alternative [5]
+Special Considerations
+SUDEP (Sudden Unexpected Death in Epilepsy): 1/1000 patients annually [5]
+Women with epilepsy: folic acid supplementation, drug level monitoring in pregnancy [5]
+Seizure precautions: padded bed rails, supervision [5]
+Driving restrictions vary by state and seizure-free period [5]
+1.4 Parkinson's Disease
+Pathophysiology
+Progressive neurodegenerative disorder [1][6]
+Loss of dopaminergic neurons in substantia nigra pars compacta [1]
+Presence of Lewy bodies (alpha-synuclein aggregates) [1]
+Dopamine depletion in striatum causes motor symptoms [1]
+Epidemiology
+Second most common neurodegenerative disease after Alzheimer's [1]
+Prevalence: 1-2 per 1000 population [1]
+Incidence increases with age: 1% over age 60, 4% over age 80 [1]
+Male to female ratio 3:2 [1]
+Mean age of onset: 60 years [1]
+Clinical Features
+Tremor: resting tremor (4-6 Hz), "pill-rolling" [1][6]
+Rigidity: lead-pipe or cogwheel rigidity [1][6]
+Bradykinesia: slowness of movement, decreased spontaneous movement [1][6]
+Postural instability: impaired balance, increased fall risk [1][6]
+--- Page 11 ---
+Other Motor Features:
+Non-Motor Symptoms:
+Differential Diagnosis:
+Masked facies: reduced facial expression [1]
+Micrographia: small handwriting [1]
+Hypophonia: soft speech [1]
+Shuffling gait with reduced arm swing [1]
+Freezing of gait [1]
+Dystonia [1]
+Autonomic: orthostatic hypotension, constipation, urinary urgency [1]
+Sleep: REM sleep behavior disorder, insomnia, excessive daytime sleepiness [1]
+Neuropsychiatric: depression, anxiety, apathy, psychosis [1]
+Cognitive: dementia in 30-80% over disease course [1]
+Sensory: hyposmia (reduced smell), pain [1]
+Diagnosis
+Clinical diagnosis based on history and examination [1][6]
+UK Parkinson's Disease Society Brain Bank criteria [1]
+Bradykinesia plus one of: rigidity, tremor, postural instability [1]
+Levodopa responsiveness supports diagnosis [1]
+DaTscan (dopamine transporter imaging) in uncertain cases [1]
+MRI brain to rule out secondary parkinsonism [1]
+Multiple system atrophy [1]
+Progressive supranuclear palsy [1]
+Corticobasal degeneration [1]
+Vascular parkinsonism [1]
+Drug-induced parkinsonism [1]
+Stages (Hoehn and Yahr Scale)
+Stage 1: Unilateral symptoms [1]
+Stage 2: Bilateral symptoms without balance impairment [1]
+Stage 3: Balance impairment, mild to moderate disability [1]
+Stage 4: Severe disability, but able to walk or stand unassisted [1]
+Stage 5: Wheelchair-bound or bedridden [1]
+--- Page 12 ---
+Levodopa/Carbidopa:
+Dopamine Agonists:
+MAO-B Inhibitors:
+COMT Inhibitors:
+Anticholinergics:
+Amantadine:
+Treatment
+Medications
+Gold standard treatment [1][6]
+Carbidopa/levodopa 25/100 mg, start 1 tablet TID, titrate as needed [1]
+Maximum benefit in first 3-5 years [1]
+Motor fluctuations and dyskinesia develop with long-term use [1]
+Controlled-release and extended-release formulations available [1]
+Pramipexole 0.125-1.5 mg TID [1]
+Ropinirole 0.25-8 mg TID [1]
+Rotigotine patch 2-8 mg/24 hours [1]
+Can delay need for levodopa in early disease [1]
+Side effects: impulse control disorders, sleep attacks [1]
+Rasagiline 0.5-1 mg daily [1]
+Selegiline 5 mg BID [1]
+Mild symptomatic benefit, may be neuroprotective [1]
+Entacapone 200 mg with each levodopa dose [1]
+Prolongs levodopa effect [1]
+Used for motor fluctuations [1]
+Trihexyphenidyl 1-5 mg TID [1]
+Primarily for tremor [1]
+Avoid in elderly due to cognitive side effects [1]
+100 mg BID-TID [1]
+Treats dyskinesia [1]
+Mild symptomatic benefit [1]
+--- Page 44 ---
+Treatment [^76]:[20]
+Fluid resuscitation: IV normal saline
+Insulin: IV regular insulin 0.1 units/kg/hour
+Potassium replacement
+Treat underlying cause
+Monitor glucose, electrolytes, acid-base status
+Chronic Complications
+Retinopathy: leading cause of blindness [^76][20][21][23]
+Nephropathy: leading cause of kidney failure [^76][20][21][23]
+Neuropathy: peripheral and autonomic [^76][20][21][23]
+Cardiovascular disease: heart attack, stroke [^76][20][21][23]
+Peripheral vascular disease [20][21][23]
+Foot ulcers and amputations [20][21][23]
+Increased infection risk [23]
+Prevention of Complications
+Glycemic control: HbA1c <7% [^76][20][21]
+Blood pressure control: <130/80 mmHg [20]
+Lipid management: statin therapy [20]
+Annual eye exams [^76][20]
+Annual urine albumin and eGFR [^76][20]
+Annual foot exams [^76][20]
+Aspirin if cardiovascular risk [20]
+ACE inhibitor or ARB if albuminuria or hypertension [20]
+Smoking cessation [^76][20]
+Special Considerations
+Exercise: adjust insulin and carbohydrate intake [^76][20]
+Sick day management: continue insulin, monitor glucose frequently, stay hydrated [^76][20]
+Pregnancy: intensive glucose control, target HbA1c <6% [20]
+--- Page 49 ---
+Combination Therapy
+Metformin + SGLT2 inhibitor + GLP-1 agonist: excellent combination [20]
+Address multiple pathways [20]
+Cardiovascular and renal protection [20]
+Weight loss [20]
+Cardiovascular Risk Reduction
+Statin therapy: atorvastatin 40-80 mg or rosuvastatin 20-40 mg [20][21]
+Blood pressure control: target <130/80 mmHg [20][21]
+ACE inhibitor or ARB preferred
+Aspirin 81-162 mg daily if cardiovascular disease or high risk [20]
+Smoking cessation [20][21][23]
+Renal Protection
+ACE inhibitor or ARB if albuminuria [20][21]
+SGLT2 inhibitor: slows CKD progression [20]
+Blood pressure and glucose control [20][21]
+Annual screening: urine albumin-to-creatinine ratio, eGFR [20][21]
+Complications
+Acute
+Hyperosmolar hyperglycemic state (HHS) [^76]:[23]
+Glucose >600 mg/dL
+Severe dehydration
+Altered mental status
+No significant ketoacidosis
+High mortality
+Treatment: fluid resuscitation, insulin, electrolyte repletion
+Chronic
+Macrovascular: coronary artery disease, stroke, peripheral arterial disease [^76][20][21][23]
+Microvascular: retinopathy, nephropathy, neuropathy [^76][20][21][23]
+Diabetic foot: ulcers, infections, amputations [20][21][23]
+--- Page 56 ---
+Evaluation:
+Goals:
+Diagnosis
+Two or more elevated readings on separate occasions [90]86][
+Proper technique [90]:86][
+Seated, back supported, feet flat
+Arm at heart level
+Appropriate cuff size
+Rest 5 minutes before measurement
+No caffeine or smoking 30 minutes prior
+Ambulatory BP monitoring: confirms diagnosis, detects white coat/masked hypertension [^86]
+Home BP monitoring: encouraged [90]86][
+History and physical [90]86][
+Labs: electrolytes, creatinine, glucose, lipid panel, urinalysis [90]86][
+ECG [ 90]86][
+Assess for target organ damage [^86]
+Screen for secondary causes if indicated [86]78][
+Target Organ Damage
+Heart: left ventricular hypertrophy, heart failure, coronary artery disease [81][^84]78][
+Brain: stroke, transient ischemic attack, dementia [81][^84]78][
+Kidneys: chronic kidney disease [81][^84]78][
+Eyes: retinopathy [81]78][
+Peripheral arteries: peripheral arterial disease [84]78][
+Treatment
+<130/80 mmHg for most adults [90]86][
+<130/80 mmHg for adults with cardiovascular disease or 10-year risk ≥10% [^86]
+Individualize based on age, comorbidities, tolerance [^86]
+Lifestyle Modifications
+Weight loss: 5-20 mmHg reduction per 10 kg [84][ 90]78][ 86][
+DASH diet: rich in fruits, vegetables, low-fat dairy, reduced saturated fat [84][ 90]78][ 86][
+Sodium restriction: <2.3 g/day, ideally <1.5 g/day [84][ 90]78][ 86][
+Physical activity: 90-150 minutes/week moderate-intensity aerobic [90]86][
+--- Page 59 ---
+IV Medications:
+Non-modifiable:
+Hypertensive Emergencies
+Severe hypertension (>180/120 mmHg) with acute target organ damage [90]81][
+Examples: hypertensive encephalopathy, acute stroke, MI, pulmonary edema, acute kidney injury,
+eclampsia [^81]
+Treatment: IV antihypertensives in ICU [^81]
+Lower BP by 25% in first hour, then to 160/100 mmHg over 2-6 hours [^81]
+Avoid rapid drops: may worsen organ perfusion [^81]
+Labetalol 20-80 mg bolus [^81]
+Nicardipine 5-15 mg/hour infusion [^81]
+Nitroprusside 0.25-10 mcg/kg/min infusion [^81]
+Enalaprilat 1.25-5 mg bolus [^81]
+Hypertensive Urgency
+Severe hypertension without acute target organ damage [^90]
+Outpatient management [^90]
+Oral medications [^90]
+Recheck in 24-48 hours [^90]
+Follow-up
+Monthly until BP controlled [^86]
+Then every 3-6 months [90]86][
+Monitor for side effects and adherence [^86]
+Assess target organ damage annually [^86]
+5.2 Coronary Artery Disease
+Definition
+Narrowing or blockage of coronary arteries due to atherosclerosis [^78]
+Leading cause of death worldwide [^78]
+Risk Factors
+Age: men ≥45, women ≥55 [^78]
+Male sex [^78]
+Family history: premature CAD [^78]
+--- Page 71 ---
+Fluid Resuscitation:
+Vasopressors:
+Source Control:
+Supportive Care:
+This comprehensive medical knowledge base provides extensive information across six critical
+specialties for implementation in a RAG-based hospital system. The content covers:
+Each section includes pathophysiology, epidemiology, clinical features, diagnostic approaches,
+treatment protocols (both pharmacological and non-pharmacological), complications, and emergency
+management guidelines where applicable.
+Initial 30 mL/kg balanced crystalloids [26][27]
+Reassess frequently [26][27]
+Avoid fluid overload [27]
+Norepinephrine first-line [26][27]
+Target MAP ≥65 mmHg [26][27]
+Central line preferred but peripheral acceptable initially [26][27]
+Identify and control infection source [26][27]
+Drainage, debridement, removal of infected devices [26][27]
+Mechanical ventilation if needed [27]
+Stress ulcer prophylaxis [27]
+DVT prophylaxis [27]
+Glycemic control [27]
+Nutrition [27]
+Prognosis
+Septic shock mortality 40% [26][27]
+Early recognition and treatment improve outcomes [26][27]
+Conclusion
+Neurology: Stroke, epilepsy, Parkinson's disease, and neurological diagnostics
+Orthopedics: Fractures, arthritis (osteoarthritis and rheumatoid), osteoporosis
+Dermatology: Acne, eczema, psoriasis with comprehensive treatment protocols
+Endocrinology: Type 1 and 2 diabetes, thyroid disorders, hormonal management
+General Medicine: Hypertension, coronary artery disease, common medical conditions
+Emergency Medicine: Trauma protocols, ACLS, sepsis management
+--- Page 73 ---
+30. https://medwayhospitals.com/orthopedic-treatment-in-chennai/
+31. https://my.clevelandclinic.org/health/diseases/21573-skin-diseases
+32. https://my.clevelandclinic.org/health/diseases/22934-brain-diseases
+33. https://www.centerfororthosurgery.com/what-conditions-does-an-orthopedic-surgeon-treat/
+34. https://www.amritahospitals.org/kochi/blog/skin-disease-symptoms-treatment-and-prevention
+35. https://www.geetanjalihospital.co.in/blogs/view/top-most-neurological-disorders-their-symptoms-and-cure
+36. https://www.shalby.org/common-orthopedic-problems-and-their-treatment/
+37. https://medlineplus.gov/skinconditions.html
+38. https://www.dignityhealth.org/conditions-and-treatments/neurology
+39. https://www.mayoclinic.org/diseases-conditions/osteoarthritis/diagnosis-treatment/drc-20351930
+40. https://my.clevelandclinic.org/health/treatments/24801-orthopaedic-surgery
+41. https://www.sciencedirect.com/science/article/pii/S2590005625001316
+42. https://www.medanta.org/patient-education-blog/well-known-skin-diseases-everyone-should-know-about
+43. https://www.endocrine.org/patient-engagement/endocrine-library/diabetes-and-endocrine-function
+44. https://docs.aws.amazon.com/prescriptive-guidance/latest/rag-healthcare-use-cases/case-1.html
+45. https://github.com/ShantamShukla/medicalrag
+46. https://my.clevelandclinic.org/health/diseases/7104-diabetes
+47. https://en.wikipedia.org/wiki/Neurological_disorder
+48. https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13692/136923K/A-RAG-based-approach-for-
+medical-question-answering-using-knowledge/10.1117/12.3068594.full
+49. https://www.dignityhealth.org/conditions-and-treatments/orthopedics
+50. https://www.mayoclinic.org/diseases-conditions/conversion-disorder/symptoms-causes/syc-20355197
+51. https://shinehospitals.in/orthopedic-conditions.php
+52. https://www.brainfacts.org/diseases-and-disorders/neurological-disorders-az
+53. https://www.mukherjeehealthcare.com/blog/4-most-common-orthopedic-conditions-and-their-symptoms
+54. https://www.trilife.in/blog/orthopedics-overview/
+55. https://www.healthdirect.gov.au/diabetes
+56. https://www.arthritis.org/diseases/osteoarthritis
+57. https://www.sciencedirect.com/science/article/pii/S0753332223015329
+58. https://www.prakashhospitals.in/blogs/top-5-warning-signs-of-orthopedic-issues-P4fb6CRHW5ZGgcj1rvhh
+59. https://www.parkhospital.in/media-room/from-fractures-to-arthritis-conditions-an-orthopedic-doctor-treats
+60. https://www.pacehospital.com/diabetes-types-symptoms-causes-and-complications
+61. https://aci.health.nsw.gov.au/ecat/adult/traumatic-injury
+62. https://en.wikipedia.org/wiki/Hypertension
+63. https://dermodirect.com.au/acne-eczema-psoriasis/
+64. https://www.healthline.com/health/skin-disorders
+65. https://moh.gov.om/media/bmwblesl/trauma-protocol.pdf
+66. https://www.summahealth.org/-/media/project/summahealth/website/page-content/ems/ems-protocols/patient-ca
+re-protocols/trauma-emergencies.pdf
+--- Page 74 ---
+67. https://pmc.ncbi.nlm.nih.gov/articles/PMC1914302/
+68. https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/symptoms-causes/syc-20373410
+69. https://www.healthline.com/health/brain-disorders
+70. https://medlineplus.gov/ency/article/007455.htm
+71. https://www.msdmanuals.com/home/skin-disorders/treatment-of-skin-disorders/treatment-of-skin-disorders

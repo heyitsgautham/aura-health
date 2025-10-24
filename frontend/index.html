@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Health - Multi-Specialty Hospital AI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Landing Page / Role Selection -->
+    <div id="landing-page" class="page active">
+        <div class="container">
+            <header class="landing-header">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" fill="#4F46E5"/>
+                        <path d="M20 10v20M10 20h20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <h1>Aura Health</h1>
+                </div>
+                <p class="tagline">AI-Powered Medical Knowledge Assistant</p>
+            </header>
+
+            <div class="role-selection">
+                <h2>Select Your Role</h2>
+                <div class="role-cards">
+                    <div class="role-card doctor-card" onclick="selectRole('doctor')">
+                        <div class="role-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Medical Professional</h3>
+                        <p>Access comprehensive medical knowledge across all specialties</p>
+                        <div class="specialty-tags">
+                            <span>Cardiology</span>
+                            <span>Pediatrics</span>
+                            <span>Neurology</span>
+                            <span>More...</span>
+                        </div>
+                    </div>
+
+                    <div class="role-card patient-card" onclick="selectRole('patient')">
+                        <div class="role-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Patient Portal</h3>
+                        <p>Get quick answers to common health questions</p>
+                        <div class="patient-info">
+                            <span>✓ Basic symptom guidance</span>
+                            <span>✓ Emergency indicators</span>
+                            <span>✓ First aid tips</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Doctor Dashboard -->
+    <div id="doctor-page" class="page">
+        <nav class="navbar">
+            <div class="nav-left">
+                <div class="logo-small">
+                    <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" fill="#4F46E5"/>
+                        <path d="M20 10v20M10 20h20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <span>Aura Health</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <span class="user-role">Medical Professional Dashboard</span>
+            </div>
+            <div class="nav-right">
+                <button class="btn-secondary" onclick="selectRole('landing')">Switch Role</button>
+            </div>
+        </nav>
+
+        <div class="main-container">
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h3>Medical Specialties</h3>
+                    <div class="domain-list">
+                        <button class="domain-btn active" data-domain="all" onclick="selectDomain('all')">
+                            <span class="domain-icon">🏥</span> All Specialties
+                        </button>
+                        <button class="domain-btn" data-domain="neurology" onclick="selectDomain('neurology')">
+                            <span class="domain-icon">🧠</span> Neurology
+                        </button>
+                        <button class="domain-btn" data-domain="orthopedics" onclick="selectDomain('orthopedics')">
+                            <span class="domain-icon">🦴</span> Orthopedics
+                        </button>
+                        <button class="domain-btn" data-domain="dermatology" onclick="selectDomain('dermatology')">
+                            <span class="domain-icon">🩺</span> Dermatology
+                        </button>
+                        <button class="domain-btn" data-domain="endocrinology" onclick="selectDomain('endocrinology')">
+                            <span class="domain-icon">💉</span> Endocrinology
+                        </button>
+                        <button class="domain-btn" data-domain="cardiology" onclick="selectDomain('cardiology')">
+                            <span class="domain-icon">❤️</span> Cardiology
+                        </button>
+                        <button class="domain-btn" data-domain="pediatrics" onclick="selectDomain('pediatrics')">
+                            <span class="domain-icon">👶</span> Pediatrics
+                        </button>
+                        <button class="domain-btn" data-domain="general_medicine" onclick="selectDomain('general_medicine')">
+                            <span class="domain-icon">🏨</span> General Medicine
+                        </button>
+                        <button class="domain-btn" data-domain="emergency_medicine" onclick="selectDomain('emergency_medicine')">
+                            <span class="domain-icon">🚑</span> Emergency Medicine
+                        </button>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3>🚀 RAG Technique</h3>
+                    <div class="technique-selector">
+                        <button class="technique-btn active" data-technique="ensemble" onclick="selectTechnique('ensemble')" title="Best quality/speed tradeoff (recommended)">
+                            <span class="tech-icon">⚡</span>
+                            <div class="tech-info">
+                                <span class="tech-name">Ensemble</span>
+                                <span class="tech-desc">Recommended</span>
+                            </div>
+                        </button>
+                        <button class="technique-btn" data-technique="basic" onclick="selectTechnique('basic')" title="Fastest retrieval">
+                            <span class="tech-icon">🎯</span>
+                            <div class="tech-info">
+                                <span class="tech-name">Basic</span>
+                                <span class="tech-desc">Fastest</span>
+                            </div>
+                        </button>
+                        <button class="technique-btn" data-technique="decomposition" onclick="selectTechnique('decomposition')" title="Break complex queries into sub-questions">
+                            <span class="tech-icon">🔄</span>
+                            <div class="tech-info">
+                                <span class="tech-name">Decomposition</span>
+                                <span class="tech-desc">Multi-part</span>
+                            </div>
+                        </button>
+                        <button class="technique-btn" data-technique="fusion" onclick="selectTechnique('fusion')" title="Query variations with RRF">
+                            <span class="tech-icon">🔀</span>
+                            <div class="tech-info">
+                                <span class="tech-name">RAG-Fusion</span>
+                                <span class="tech-desc">Synonyms</span>
+                            </div>
+                        </button>
+                        <button class="technique-btn" data-technique="adaptive" onclick="selectTechnique('adaptive')" title="Auto-adjust based on complexity">
+                            <span class="tech-icon">🎚️</span>
+                            <div class="tech-info">
+                                <span class="tech-name">Adaptive</span>
+                                <span class="tech-desc">Auto-adjust</span>
+                            </div>
+                        </button>
+                        <button class="technique-btn" data-technique="flare" onclick="selectTechnique('flare')" title="Iterative retrieval">
+                            <span class="tech-icon">�</span>
+                            <div class="tech-info">
+                                <span class="tech-name">FLARE</span>
+                                <span class="tech-desc">Iterative</span>
+                            </div>
+                        </button>
+                    </div>
+                    <div class="technique-help">
+                        <small id="technique-description">Combines multiple retrieval strategies for best results</small>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h3>Quick Access</h3>
+                    <div class="quick-links">
+                        <a href="#" class="quick-link">� Demo Queries</a>
+                        <a href="#" class="quick-link">📚 Documentation</a>
+                        <a href="#" class="quick-link">⚙️ Settings</a>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="content">
+                <div class="query-section">
+                    <div class="query-header">
+                        <h2>Ask Medical Question</h2>
+                        <div class="header-badges">
+                            <div class="selected-domain" id="selected-domain-display">
+                                <span class="label">Specialty:</span>
+                                <span class="domain-badge">All Specialties</span>
+                            </div>
+                            <div class="selected-technique" id="selected-technique-display">
+                                <span class="label">Technique:</span>
+                                <span class="technique-badge" id="technique-badge">Ensemble</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Demo Query Suggestions -->
+                    <div class="demo-queries">
+                        <span class="demo-label">Try these:</span>
+                        <button class="demo-query-btn" onclick="loadDemoQuery('What is normal blood pressure?')">
+                            Blood Pressure
+                        </button>
+                        <button class="demo-query-btn" onclick="loadDemoQuery('What are the symptoms and treatment for diabetes?')">
+                            Diabetes Info
+                        </button>
+                        <button class="demo-query-btn" onclick="loadDemoQuery('What is the ABCDE approach in trauma management?')">
+                            Trauma Protocol
+                        </button>
+                        <button class="demo-query-btn" onclick="loadDemoQuery('What are the signs of a stroke?')">
+                            Stroke Signs
+                        </button>
+                    </div>
+
+                    <div class="query-input-container">
+                        <textarea 
+                            id="doctor-query" 
+                            class="query-input" 
+                            placeholder="Enter your medical query... (e.g., 'What are the symptoms of myocardial infarction?')"
+                            rows="4"
+                        ></textarea>
+                        <div class="input-actions">
+                            <button class="btn-primary" onclick="submitDoctorQuery()">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <circle cx="11" cy="11" r="8" stroke-width="2"/>
+                                    <path d="m21 21-4.35-4.35" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                Search Knowledge Base
+                            </button>
+                            <button class="btn-text" onclick="clearQuery()">Clear</button>
+                        </div>
+                    </div>
+
+                    <div id="doctor-results" class="results-container">
+                        <!-- Results will be inserted here -->
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Patient Portal -->
+    <div id="patient-page" class="page">
+        <nav class="navbar patient-nav">
+            <div class="nav-left">
+                <div class="logo-small">
+                    <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="20" r="18" fill="#10B981"/>
+                        <path d="M20 10v20M10 20h20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <span>Aura Health</span>
+                </div>
+            </div>
+            <div class="nav-center">
+                <span class="user-role">Patient Portal</span>
+            </div>
+            <div class="nav-right">
+                <button class="btn-secondary" onclick="selectRole('landing')">Back to Home</button>
+            </div>
+        </nav>
+
+        <div class="patient-container">
+            <div class="patient-header">
+                <h1>How can we help you today?</h1>
+                <p class="disclaimer">⚠️ This is for informational purposes only. In case of emergency, call 911 or visit the nearest hospital.</p>
+            </div>
+
+            <div class="patient-content">
+                <div class="quick-questions">
+                    <h3>Common Questions</h3>
+                    <div class="question-cards">
+                        <button class="question-card" onclick="askPatientQuestion('When should I take my child to the doctor for fever?')">
+                            <span class="q-icon">🤒</span>
+                            <span class="q-text">Fever guidance</span>
+                        </button>
+                        <button class="question-card" onclick="askPatientQuestion('What temperature is considered a fever?')">
+                            <span class="q-icon">🌡️</span>
+                            <span class="q-text">Temperature ranges</span>
+                        </button>
+                        <button class="question-card" onclick="askPatientQuestion('When can I take paracetamol?')">
+                            <span class="q-icon">💊</span>
+                            <span class="q-text">Medication timing</span>
+                        </button>
+                        <button class="question-card" onclick="askPatientQuestion('What are signs of dehydration?')">
+                            <span class="q-icon">💧</span>
+                            <span class="q-text">Dehydration signs</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="patient-query-section">
+                    <h3>Ask Your Question</h3>
+                    <div class="query-input-container">
+                        <textarea 
+                            id="patient-query" 
+                            class="query-input patient-input" 
+                            placeholder="Ask about common symptoms, fever, medication timing..."
+                            rows="3"
+                        ></textarea>
+                        <div class="input-actions">
+                            <button class="btn-primary patient-btn" onclick="submitPatientQuery()">
+                                Get Answer
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="patient-results" class="results-container patient-results">
+                        <!-- Results will be inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

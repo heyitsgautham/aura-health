@@ -1,0 +1,165 @@
+# EMERGENCY MEDICINE MEDICAL KNOWLEDGE BASE
+
+
+--- Page 63 ---
+Primary Survey (ABCDE):
+Treat life-threatening injuries immediately [^85]
+Do not move to secondary survey until primary survey complete and patient stable [^85]
+6.1 Trauma Management
+Initial Assessment (ATLS Principles)
+Airway with C-spine protection [80][ 89]77][ 85][
+Breathing and ventilation [80][ 89]77][ 85][
+Circulation with hemorrhage control [80][ 89]77][ 85][
+Disability (neurologic status) [80][ 89]77][ 85][
+Exposure and environmental control [80][ 89]77][ 85][
+Airway Management
+Assess patency [80]77][
+Look for obstruction: foreign body, blood, vomit, swelling [^77]
+Listen for abnormal sounds: stridor, gurgling [^77]
+Maintain C-spine immobilization [80][^89]77][
+Jaw thrust (not head tilt-chin lift) if trauma [89]77][
+Suction if needed [^77]
+Oropharyngeal or nasopharyngeal airway [^77]
+Intubation if [80]:77][
+GCS ≤8
+Inability to protect airway
+Severe maxillofacial trauma
+Risk of airway obstruction
+Surgical airway (cricothyrotomy) if unable to intubate [^77]
+Breathing
+Inspect chest wall movement [80][^89]77][
+Auscultate breath sounds [80]77][
+Oxygen 15 L/min via non-rebreather mask [^77]
+Target SpO2 >94% [80]77][
+Immediately life-threatening chest injuries (treat during primary survey) [80]:77][
+Tension pneumothorax
+Open pneumothorax (sucking chest wound)
+--- Page 67 ---
+Bilateral needle decompression [80]77][
+Rapid volume resuscitation [80]77][
+Consider resuscitative thoracotomy in ED [^77]
+Penetrating trauma: better survival than blunt [^77]
+Hemorrhage Control
+Life-threatening hemorrhage leading cause of preventable death [80]77][
+Control during circulation assessment [80]77][
+Techniques [80]:77][
+Direct pressure
+Pressure dressing
+Tourniquet (document time)
+Hemostatic agents
+Wound packing
+Tranexamic acid (TXA) 1 g IV over 10 minutes within 3 hours of injury [80]77][
+Repeat TXA 1 g over 8 hours [^77]
+Reduces mortality in hemorrhagic shock [^77]
+Spinal Motion Restriction
+Not all trauma patients need immobilization [80]77][
+Indications [80]:77][
+Altered mental status
+Neurologic deficit
+Spinal pain or tenderness
+Anatomic deformity
+High-energy mechanism with distracting injury
+Intoxication
+Cervical collar and backboard for transport [80]77][
+Remove backboard once in ED to prevent pressure ulcers [^77]
+6.2 Advanced Cardiac Life Support (ACLS)
+--- Page 68 ---
+High-Quality CPR:
+Shockable Rhythms (VF/Pulseless VT):
+Non-Shockable Rhythms (Asystole/PEA):
+Return of Spontaneous Circulation (ROSC):
+Cardiac Arrest Algorithms
+Pulseless Arrest
+Check responsiveness [26]
+Activate emergency response [26]
+Check pulse (≤10 seconds) [26]
+No pulse: begin CPR immediately [26]
+Chest compressions :[26]
+Rate 100-120/min
+Depth 2-2.4 inches (5-6 cm)
+Full chest recoil between compressions
+Minimize interruptions (<10 seconds)
+Switch compressors every 2 minutes
+Ventilation: 30:2 ratio (1 rescuer), continuous compressions 10 breaths/min (advanced airway)
+[26]
+Attach AED/defibrillator [26]
+Immediate defibrillation :[26]
+Biphasic: 120-200 J (follow manufacturer)
+Monophasic: 360 J
+Resume CPR immediately for 2 minutes [26]
+Check rhythm [26]
+If still VF/pVT: shock again [26]
+Epinephrine 1 mg IV/IO every 3-5 minutes [26]
+Amiodarone 300 mg IV/IO first dose, 150 mg second dose [26]
+Or lidocaine 1-1.5 mg/kg first dose, 0.5-0.75 mg/kg second dose [26]
+Treat reversible causes [26]
+CPR 2 minutes [26]
+Epinephrine 1 mg IV/IO every 3-5 minutes [26]
+Check rhythm [26]
+Treat reversible causes [26]
+--- Page 69 ---
+Stable Narrow Complex (QRS <0.12 sec):
+Stable Wide Complex (QRS ≥0.12 sec):
+Pulse and blood pressure return [26]
+Continue supportive care [26]
+12-lead ECG [26]
+Consider hypothermia protocol [26]
+Coronary angiography if STEMI [26]
+ICU admission [26]
+Bradycardia
+Heart rate <60 bpm [26]
+Assess for hemodynamic instability :[26]
+Hypotension
+Altered mental status
+Chest pain
+Pulmonary edema
+Stable: monitor, identify cause [26]
+Unstable: immediate treatment [26]
+Atropine 1 mg IV, repeat every 3-5 minutes (max 3 mg) [26]
+If atropine ineffective :[26]
+Transcutaneous pacing
+Dopamine 5-20 mcg/kg/min infusion
+Epinephrine 2-10 mcg/min infusion
+Prepare for transvenous pacing [26]
+Tachycardia
+Heart rate >100 bpm [26]
+Assess for hemodynamic instability [26]
+Stable: attempt to identify type [26]
+Likely supraventricular tachycardia [26]
+Vagal maneuvers [26]
+Adenosine 6 mg IV rapid push, may repeat 12 mg [26]
+If adenosine ineffective: beta-blocker or calcium channel blocker [26]
+Assume ventricular tachycardia [26]
+Amiodarone 150 mg IV over 10 minutes [26]
+--- Page 70 ---
+Unstable Tachycardia (any type):
+Hour-1 Bundle:
+Antibiotics:
+Synchronized cardioversion if unstable [26]
+Immediate synchronized cardioversion [26]
+Sedate if conscious [26]
+Shock energy :[26]
+Narrow regular: 50-100 J
+Wide regular: 100 J
+Irregular: 200 J
+6.3 Sepsis and Septic Shock
+Definitions
+Sepsis: life-threatening organ dysfunction from dysregulated host response to infection [26][27]
+Septic shock: sepsis with persistent hypotension requiring vasopressors and lactate >2 mmol/L
+[26][27]
+Recognition
+qSOFA (quick Sequential Organ Failure Assessment) :[26][27]
+Respiratory rate ≥22
+Altered mentation (GCS <15)
+Systolic BP ≤100 mmHg
+≥2 positive: high risk mortality
+SOFA score (ICU): respiratory, coagulation, liver, cardiovascular, CNS, renal [26]
+Management (Surviving Sepsis Campaign)
+Measure lactate [26][27]
+Obtain blood cultures before antibiotics [26][27]
+Administer broad-spectrum antibiotics [26][27]
+Fluid resuscitation 30 mL/kg crystalloid if hypotension or lactate ≥4 mmol/L [26][27]
+Vasopressors if hypotensive during or after fluid resuscitation to maintain MAP ≥65 mmHg [26][27]
+Empiric broad-spectrum [26][27]
+Within 1 hour of recognition [26][27]
+De-escalate based on cultures [26][27]

@@ -1,0 +1,629 @@
+# ORTHOPEDICS MEDICAL KNOWLEDGE BASE
+
+
+--- Page 13 ---
+Surgical Treatment
+Deep brain stimulation (DBS): electrodes in subthalamic nucleus or globus pallidus [1][6]
+Candidates: good levodopa response, motor fluctuations, no significant cognitive impairment [1]
+40-50% reduction in motor symptoms and medication [1]
+Non-Pharmacological
+Physical therapy: gait training, balance exercises [1]
+Occupational therapy: activities of daily living [1]
+Speech therapy: voice and swallowing [1]
+Exercise: aerobic exercise may be neuroprotective [1]
+Complications
+Motor fluctuations: wearing-off, on-off phenomenon [1]
+Dyskinesia: involuntary movements from long-term levodopa [1]
+Freezing of gait [1]
+Falls and fractures [1]
+Dementia [1]
+Psychosis [1]
+Orthostatic hypotension [1]
+Dysphagia and aspiration [1]
+2. ORTHOPEDICS (Bones and Joints)
+2.1 Musculoskeletal Anatomy
+Bone Structure
+206 bones in adult skeleton [7][8]
+Functions: support, protection, movement, mineral storage, blood cell production [7]
+Cortical (compact) bone: dense outer layer [7]
+Trabecular (cancellous) bone: porous inner layer [7]
+Bone marrow: red (hematopoietic) and yellow (fatty) [7]
+--- Page 14 ---
+Joint Types
+Synovial joints: freely movable (knee, hip, shoulder) [7]
+Cartilaginous joints: slightly movable (vertebrae, pubic symphysis) [7]
+Fibrous joints: immovable (skull sutures) [7]
+Synovial Joint Components
+Articular cartilage: smooth hyaline cartilage covers bone ends [9]
+Synovial membrane: produces synovial fluid for lubrication [9]
+Joint capsule: fibrous tissue surrounds joint [9]
+Ligaments: connect bone to bone, provide stability [9]
+Tendons: connect muscle to bone, enable movement [9]
+2.2 Osteoarthritis
+Pathophysiology
+Progressive degenerative joint disease [9][10][11]
+Cartilage breakdown and loss [9][10]
+Subchondral bone changes [9]
+Synovial inflammation [9]
+Osteophyte (bone spur) formation [9]
+Epidemiology
+Most common form of arthritis [9][11]
+Affects 32.5 million US adults [9]
+Prevalence increases with age [9][11]
+More common in women [9]
+Leading cause of disability in elderly [9]
+Risk Factors
+Age >50 years [9][10][11]
+Female sex [9][10]
+Obesity: increases mechanical stress on joints [9][10][11]
+Joint injury or overuse [9][10]
+Repetitive stress: occupational or sports-related [9][10]
+Genetics: family history [9][10]
+Joint malalignment [9]
+--- Page 15 ---
+Commonly Affected Joints:
+Metabolic disorders [9]
+Clinical Features
+Joint pain: worse with activity, improves with rest [9][10][11]
+Morning stiffness <30 minutes [9][11]
+Crepitus: grating sensation with movement [9][10][11]
+Limited range of motion [9][10][11]
+Joint swelling [9][10][11]
+Muscle weakness around affected joint [9]
+Joint instability or buckling [9][11]
+Bone enlargement [9]
+Knees (most common) [9][10][11]
+Hips [9][10][11]
+Hands: distal interphalangeal (DIP), proximal interphalangeal (PIP), first carpometacarpal (CMC)
+joints [9][11]
+Spine: cervical and lumbar [9]
+Feet: first metatarsophalangeal joint [9]
+Diagnosis
+Clinical diagnosis based on history and physical examination [9][11]
+X-ray findings :[9][11]
+Joint space narrowing
+Osteophytes (bone spurs)
+Subchondral sclerosis
+Subchondral cysts
+MRI: evaluates cartilage, soft tissues, bone marrow [9]
+Laboratory tests: normal ESR and CRP (differentiates from inflammatory arthritis) [9][11]
+Joint aspiration: clear viscous fluid, <2000 WBC/μL [9][11]
+Treatment
+--- Page 16 ---
+Topical Agents:
+Oral Medications:
+Intra-articular Injections:
+Non-Pharmacological
+Weight loss: 10% weight reduction decreases symptoms significantly [9][10]
+Exercise: aerobic, strengthening, range of motion [9][10][11]
+Physical therapy: improve strength and flexibility [9][10]
+Occupational therapy: joint protection, assistive devices [9]
+Heat and cold therapy [9][10]
+Braces, orthotics, shoe inserts [9][10]
+Assistive devices: cane, walker [9][10]
+Pharmacological
+Diclofenac gel 1%: apply to affected joint 4 times daily [9]
+Capsaicin cream: apply 3-4 times daily [9]
+Fewer systemic side effects than oral medications [9]
+Acetaminophen: 325-650 mg every 4-6 hours (max 4 g/day) [9][10]
+First-line for mild-moderate pain
+Monitor liver function
+NSAIDs :[9][10]
+Ibuprofen 400-800 mg TID
+Naproxen 500 mg BID
+Celecoxib 200 mg daily
+Risks: GI bleeding, cardiovascular events, kidney injury
+Duloxetine 30-60 mg daily: for chronic OA pain [9]
+Corticosteroids: triamcinolone 40 mg [9][10]
+Provides 4-12 weeks pain relief
+Limit to 3-4 injections per year
+Hyaluronic acid: series of 3-5 injections [9][10]
+Results controversial
+--- Page 17 ---
+Joint Replacement (Arthroplasty):
+Other Surgical Options:
+Surgical Treatment
+Total knee replacement :[9][10][8]
+Indications: severe OA unresponsive to conservative treatment
+90% good-excellent outcomes
+Prosthesis lifespan 15-20 years
+Total hip replacement :[9][10]
+Similar indications and outcomes as knee
+Partial joint replacement (unicompartmental) [9]
+Arthroscopy: debride loose cartilage [9][10]
+Osteotomy: realign joint to shift weight [9][10]
+Joint fusion (arthrodesis): for end-stage OA [9]
+Complications
+Chronic pain and disability [9][11]
+Falls and fractures [11]
+Obesity and cardiovascular disease from inactivity [11]
+Depression and anxiety [11]
+Side effects from medications [9]
+Prevention
+Maintain healthy weight [9][10]
+Regular exercise [9][10]
+Avoid repetitive joint stress [9]
+Proper ergonomics [9]
+Treat joint injuries promptly [9][10]
+2.3 Rheumatoid Arthritis
+Pathophysiology
+Chronic systemic autoimmune disease [12][13]
+Immune system attacks synovial membrane [12][13]
+Inflammatory synovitis leads to cartilage and bone destruction [12]
+Pannus formation: inflammatory granulation tissue [12]
+--- Page 18 ---
+Joint Manifestations:
+Commonly Affected Joints:
+Extra-articular Manifestations:
+Laboratory Tests:
+Epidemiology
+Affects 0.5-1% of population [12][13]
+Female to male ratio 3:1 [12][13]
+Peak onset age 40-60 years [12]
+Can occur at any age [12][13]
+Clinical Features
+Symmetric polyarthritis: multiple joints on both sides [12][13]
+Morning stiffness >1 hour [12][13]
+Pain, swelling, warmth in affected joints [12][13]
+Tender and swollen joints [12][13]
+Loss of range of motion [12]
+Joint deformities with progression [12]
+Hands: metacarpophalangeal (MCP), proximal interphalangeal (PIP) [12][13]
+Wrists [12][13]
+Feet: metatarsophalangeal (MTP) joints [12]
+Knees [12]
+Spares distal interphalangeal (DIP) joints (unlike OA) [12]
+Constitutional: fatigue, fever, weight loss [12][13]
+Rheumatoid nodules: subcutaneous, over pressure points [12]
+Eyes: episcleritis, scleritis, dry eyes [12]
+Lungs: interstitial lung disease, pleural effusion [12]
+Heart: pericarditis, increased cardiovascular risk [12]
+Blood: anemia of chronic disease [12]
+Vasculitis in severe cases [12]
+Diagnosis
+Rheumatoid factor (RF): positive in 70-80% [12][13]
+Anti-cyclic citrullinated peptide (anti-CCP): positive in 60-80%, more specific [12][13]
+ESR and CRP: elevated, correlate with disease activity [12][13]
+--- Page 19 ---
+Imaging:
+Classification Criteria (ACR/EULAR 2010):
+Goals:
+Conventional Synthetic DMARDs:
+Biologic DMARDs (for inadequate response to csDMARDs):
+Complete blood count: anemia, thrombocytosis [12]
+Comprehensive metabolic panel: baseline before treatment [12]
+X-rays :[12][13]
+Early: soft tissue swelling, periarticular osteopenia
+Late: joint space narrowing, erosions, subluxation
+Ultrasound: detects synovitis, erosions [12]
+MRI: most sensitive for early erosions [12]
+Joint involvement: small joints score higher [12]
+Serology: RF and/or anti-CCP [12]
+Acute phase reactants: ESR and/or CRP [12]
+Duration of symptoms: ≥6 weeks [12]
+Score ≥6 out of 10: definite RA [12]
+Treatment
+Achieve remission or low disease activity [12]
+Prevent joint damage [12]
+Maintain function and quality of life [12]
+Early aggressive treatment improves outcomes [12]
+Disease-Modifying Antirheumatic Drugs (DMARDs)
+Methotrexate 7.5-25 mg weekly (first-line) :[12][13]
+Monitor CBC, LFTs every 8-12 weeks
+Give folic acid 1 mg daily
+Avoid alcohol
+Hydroxychloroquine 200-400 mg daily :[12]
+Eye exams annually for retinal toxicity
+Sulfasalazine 1-3 g daily [12]
+Leflunomide 10-20 mg daily [12]
+TNF inhibitors :[12]
+--- Page 20 ---
+JAK Inhibitors:
+Adalimumab 40 mg subcutaneous every 2 weeks
+Etanercept 50 mg subcutaneous weekly
+Infliximab 3-10 mg/kg IV every 8 weeks
+Screen for TB before initiation
+IL-6 inhibitors: tocilizumab, sarilumab [12]
+T-cell costimulation inhibitor: abatacept [12]
+B-cell depleting: rituximab [12]
+Tofacitinib 5 mg BID [12]
+Baricitinib 2 mg daily [12]
+Upadacitinib 15 mg daily [12]
+Glucocorticoids
+Prednisone 5-10 mg daily for bridging therapy [12][13]
+Use lowest dose for shortest duration [12]
+Taper as DMARDs take effect [12]
+NSAIDs
+For symptom relief [12][13]
+Do not modify disease progression [12]
+Non-Pharmacological
+Physical therapy [12][13]
+Occupational therapy [12][13]
+Exercise: maintain joint mobility and muscle strength [12]
+Joint protection techniques [12]
+Monitoring
+Disease activity: DAS28, CDAI, SDAI scores [12]
+Laboratory: CBC, CMP, ESR, CRP [12]
+Imaging: X-rays annually [12]
+Screen for infections, malignancies [12]
+--- Page 21 ---
+By Skin Integrity:
+By Fracture Pattern:
+By Location:
+Complications
+Joint destruction and deformity [12][13]
+Disability [12]
+Cardiovascular disease: 1.5-2x increased risk [12]
+Infections: increased risk with immunosuppression [12]
+Osteoporosis and fractures [12]
+Interstitial lung disease [12]
+Lymphoma: 2-3x increased risk [12]
+2.4 Fractures
+Classification
+Closed (simple): skin intact [^75][7][14]
+Open (compound): bone communicates with external environment [^75][7][14]
+Transverse: perpendicular to long axis [^75][7]
+Oblique: diagonal [7]
+Spiral: twisting injury [^75][7]
+Comminuted: >2 fragments [^75][7]
+Segmental: fracture at two levels [7]
+Greenstick: incomplete fracture, one cortex broken [7]
+Torus (buckle): compression fracture [7]
+Impacted: bone ends driven into each other [^75]
+Diaphyseal: shaft [7]
+Metaphyseal: between shaft and end [7]
+Epiphyseal: growth plate (children) [7]
+Intra-articular: involves joint surface [^75][7]
+Common Fractures
+--- Page 22 ---
+Hip Fracture
+Intracapsular: femoral neck, subcapital [^75][8]
+Extracapsular: intertrochanteric, subtrochanteric [^75][8]
+High mortality: 20-30% at 1 year [8]
+Risk factors: osteoporosis, falls, age >65 [^75][8]
+Treatment: surgery within 48 hours [8]
+Hemiarthroplasty or total hip replacement for displaced femoral neck
+ORIF with sliding hip screw for intertrochanteric
+Distal Radius Fracture (Colles' Fracture)
+Most common upper extremity fracture [^75]
+Fall on outstretched hand [^75]
+Dorsal angulation and displacement [^75]
+Treatment: closed reduction and casting vs. ORIF [^75]
+Ankle Fracture
+Lateral malleolus (fibula) most common [^75]
+Bimalleolar: lateral and medial malleoli [^75]
+Trimalleolar: adds posterior malleolus [^75]
+Treatment: based on stability [^75]
+Stable: cast immobilization
+Unstable: ORIF
+Vertebral Compression Fracture
+Common in osteoporosis [^73]
+Thoracolumbar junction most affected [^73]
+Treatment: pain management, bracing, vertebroplasty/kyphoplasty [^73]
+Diagnosis
+Clinical: pain, swelling, deformity, crepitus, loss of function [^75][7]
+X-ray: two views (AP and lateral) minimum [^75][7]
+CT: complex fractures, intra-articular extension [7]
+MRI: occult fractures, soft tissue injury [7]
+--- Page 23 ---
+Factors Affecting Healing:
+Treatment
+Non-Operative
+Closed reduction [7][15]
+Immobilization: cast, splint, brace [^75][7][15]
+Protected weight-bearing [7]
+Physical therapy [7]
+Operative
+Open reduction internal fixation (ORIF): plates, screws, rods [^75][7][15]
+Intramedullary nailing: long bone fractures [15]
+External fixation: open fractures, temporary stabilization [7][15]
+Arthroplasty: joint replacement for fractures in osteoporotic bone [7]
+Fracture Healing
+Inflammatory phase: hematoma formation (days 0-7) [7]
+Reparative phase: soft callus (weeks 1-4), hard callus (weeks 4-12) [7]
+Remodeling phase: months to years [7]
+Age: slower in elderly [7]
+Nutrition: protein, vitamin D, calcium [7]
+Blood supply: essential for healing [7]
+Fracture stability: immobilization promotes healing [7]
+Infection: delays healing [7]
+Smoking: impairs healing [7]
+Diabetes: slower healing [7]
+Medications: NSAIDs may delay healing [7]
+Complications
+Early
+Hemorrhage and shock [^75][14]
+Fat embolism syndrome [14]
+Compartment syndrome [^75]:[7][14]
+6 P's: Pain (out of proportion), Pressure, Pallor, Paresthesias, Pulselessness, Paralysis
+--- Page 24 ---
+Emergency fasciotomy within 6-8 hours
+Vascular injury [^75][14]
+Nerve injury [^75][14]
+Late
+Malunion: healed in abnormal position [^75][7]
+Nonunion: failure to heal after 6-9 months [^75][7]
+Delayed union: slower than expected healing [7]
+Infection (osteomyelitis) [^75][7]
+Post-traumatic arthritis [^75][7][16]
+Complex regional pain syndrome [7]
+Avascular necrosis [7]
+Open Fracture Management
+Gustilo-Anderson classification :[14]
+Type I: wound <1 cm, minimal contamination
+Type II: wound 1-10 cm, moderate soft tissue damage
+Type III: wound >10 cm, extensive damage
+IIIA: adequate soft tissue coverage
+IIIB: requires flap coverage
+IIIC: vascular injury requiring repair
+Treatment [^75]:[14]
+IV antibiotics immediately
+Tetanus prophylaxis
+Irrigation and debridement in OR within 6 hours
+Stabilization
+Wound management
+2.5 Osteoporosis
+Definition
+Systemic skeletal disease characterized by low bone mass and microarchitectural deterioration
+[^73][12]
+Increased bone fragility and fracture risk [12]
+--- Page 25 ---
+DEXA Scan (Dual-Energy X-ray Absorptiometry):
+Screening Recommendations:
+Epidemiology
+10 million Americans have osteoporosis [12]
+44 million have low bone density (osteopenia) [12]
+50% of women and 25% of men over 50 will have osteoporosis-related fracture [12]
+Risk Factors
+Age >65 years [^73][12]
+Female sex [^73][12]
+Postmenopausal status [12]
+Low body weight (<127 lbs) [12]
+Smoking [^73][12]
+Excessive alcohol [^73][12]
+Family history [^73][12]
+Caucasian or Asian race [12]
+Sedentary lifestyle [^73][12]
+Low calcium and vitamin D intake [12]
+Medications: glucocorticoids, anticonvulsants, PPIs [12]
+Medical conditions: hyperthyroidism, hyperparathyroidism, celiac disease [12]
+Diagnosis
+Gold standard for diagnosis [^73][12]
+Measures bone mineral density (BMD) [12]
+T-score: compares to young adult mean [12]
+Normal: T-score ≥-1.0
+Osteopenia: T-score -1.0 to -2.5
+Osteoporosis: T-score ≤-2.5
+Severe osteoporosis: T-score ≤-2.5 with fracture
+Z-score: compares to age-matched mean [12]
+Women ≥65 years [12]
+Postmenopausal women <65 with risk factors [12]
+Men ≥70 years [12]
+Adults with fragility fracture [12]
+--- Page 26 ---
+Laboratory Tests:
+Bisphosphonates (First-line):
+Denosumab:
+Selective Estrogen Receptor Modulator:
+Calcium, phosphate, alkaline phosphatase [12]
+25-hydroxyvitamin D [12]
+TSH, PTH if indicated [12]
+Testosterone in men [12]
+Rule out secondary causes [12]
+Treatment
+Non-Pharmacological
+Weight-bearing exercise [^73][12]
+Resistance training [^73][12]
+Balance training: reduce fall risk [12]
+Calcium 1200 mg/day [^73][12]
+Vitamin D 800-1000 IU/day [^73][12]
+Smoking cessation [^73][12]
+Limit alcohol [^73][12]
+Fall prevention strategies [12]
+Pharmacological
+Alendronate 70 mg weekly or 10 mg daily [12]
+Risedronate 35 mg weekly or 5 mg daily [12]
+Ibandronate 150 mg monthly [12]
+Zoledronic acid 5 mg IV annually [12]
+Take on empty stomach with water, remain upright 30 minutes [12]
+Side effects: esophagitis, atypical femur fractures, osteonecrosis of jaw [12]
+60 mg subcutaneous every 6 months [12]
+RANKL inhibitor [12]
+Risk of rebound fractures if discontinued [12]
+Raloxifene 60 mg daily [12]
+Reduces vertebral but not hip fractures [12]
+--- Page 27 ---
+Parathyroid Hormone Analogs (Anabolic):
+Romosozumab:
+Increases VTE risk [12]
+Teriparatide 20 mcg subcutaneous daily [12]
+Abaloparatide 80 mcg subcutaneous daily [12]
+For severe osteoporosis [12]
+Maximum 2 years duration [12]
+210 mg subcutaneous monthly for 12 months [12]
+Sclerostin inhibitor [12]
+For high fracture risk [12]
+Cardiovascular contraindication [12]
+Duration of Treatment
+Bisphosphonates: 3-5 years, then reassess [12]
+Drug holiday after 5 years if low risk [12]
+Continue if high fracture risk [12]
+Complications
+Fragility fractures [^73]:[12]
+Hip: highest morbidity and mortality
+Vertebral: pain, kyphosis, height loss
+Wrist (Colles' fracture)
+Chronic pain [^73]
+Disability and loss of independence [12]
+Increased mortality [12]
+3. DERMATOLOGY (Skin Conditions)
+3.1 Skin Anatomy and Function
+Structure
+Largest organ: 1.5-2 m² surface area, 16% body weight [17][18]
+Three layers: epidermis, dermis, hypodermis [17]
+Epidermis: keratinocytes, melanocytes, Langerhans cells, Merkel cells [17]
+Dermis: collagen, elastin, blood vessels, nerves, hair follicles, sweat glands [17]
+--- Page 48 ---
+Sulfonylureas:
+Thiazolidinediones:
+Alpha-glucosidase Inhibitors:
+Insulin:
+GLP-1 Receptor Agonists:
+Dual GLP-1/GIP Agonist:
+Weight neutral [20]
+Well tolerated [20]
+Glipizide 2.5-20 mg daily [^76][20]
+Glimepiride 1-8 mg daily [20]
+Glyburide 1.25-20 mg daily [20]
+Stimulate insulin secretion [20]
+Inexpensive [20]
+Side effects: hypoglycemia, weight gain [^76][20]
+Pioglitazone 15-45 mg daily [20]
+Improve insulin sensitivity [20]
+Side effects: weight gain, fluid retention, bone fractures, bladder cancer risk [20]
+Contraindicated in heart failure [20]
+Acarbose 25-100 mg TID with meals [20]
+Slow carbohydrate absorption [20]
+Modest efficacy [20]
+Side effects: flatulence, diarrhea [20]
+Injectable Medications
+Needed when oral agents insufficient [^76][20]
+Start with basal insulin (glargine, detemir, degludec) [^76][20]
+Add prandial insulin if needed [20]
+Basal-bolus regimen for intensive control [20]
+See above [20]
+Often preferred over basal insulin for initial injectable [20]
+Tirzepatide 5-15 mg weekly subcutaneous [20]
+Superior HbA1c lowering and weight loss [20]
+Similar side effects to GLP-1 agonists [20]
+--- Page 52 ---
+Graves' Disease Specific:
+Myxedema Coma
+Rare, life-threatening [24]
+Severe hypothyroidism, altered mental status, hypothermia [24]
+Treatment: IV levothyroxine, corticosteroids, supportive care [24]
+Hyperthyroidism
+Definition
+Excess thyroid hormone production [24][25]
+Causes
+Graves' disease (most common): autoimmune, TSH receptor antibodies [24][25]
+Toxic multinodular goiter [24]
+Toxic adenoma [24]
+Thyroiditis: transient hyperthyroidism [24][25]
+Subacute (de Quervain's): painful, post-viral
+Silent (lymphocytic): painless, postpartum common
+Excessive iodine exposure [24]
+Exogenous thyroid hormone [24]
+Clinical Features
+Anxiety, irritability [24][25]
+Heat intolerance, sweating [24][25]
+Weight loss despite increased appetite [24][25]
+Palpitations, tachycardia [24][25]
+Tremor [24][25]
+Diarrhea [24][25]
+Warm, moist skin [24]
+Hair thinning [24]
+Muscle weakness [24]
+Menstrual irregularities [24]
+Osteoporosis [24]
+Diffuse goiter [24][25]
+Ophthalmopathy: proptosis, lid lag, diplopia [24][25]
+--- Page 64 ---
+Tension Pneumothorax:
+Open Pneumothorax:
+Massive hemothorax
+Flail chest
+Cardiac tamponade
+Air accumulates in pleural space under pressure [80]77][
+Deviated trachea away from injury [^77]
+Decreased breath sounds [^77]
+Hypotension [^77]
+JVD [^77]
+Hypoxia [^77]
+Treatment: immediate needle decompression (2nd intercostal space midclavicular line or 5th
+intercostal space anterior axillary line) [80]77][
+Follow with chest tube [80]77][
+Chest wall defect communicates with pleural space [80]77][
+Occlusive dressing taped on 3 sides (allows air out but not in) [80]77][
+Chest tube placement [80]77][
+Circulation
+Control external bleeding [80][^89]77][
+Direct pressure first [80][^89]77][
+Tourniquet if limb bleeding uncontrolled [80][^89]77][
+Pelvic binder if unstable pelvic fracture [80]77][
+Two large-bore IV (14-16 gauge) [80][^89]77][
+Fluid resuscitation [80][^89]:77][
+Adults: 1-2 L normal saline or lactated Ringer's bolus
+Children: 20 mL/kg bolus
+Blood products if ongoing hemorrhage [80]:77][
+1:1:1 ratio of packed RBCs, plasma, platelets
+Massive transfusion protocol
+Permissive hypotension in penetrating trauma: target SBP 80-90 mmHg until hemorrhage
+controlled [^77]
+Assess pulses [80][^89]77][
+Capillary refill [89]77][
+--- Page 65 ---
+Disability
+Glasgow Coma Scale (GCS) [80][^89]:77][
+Eye opening (1-4)
+Verbal response (1-5)
+Motor response (1-6)
+Total 3-15
+Severe: ≤8, Moderate: 9-12, Mild: 13-15
+Pupil size and reactivity [80][^89]77][
+Lateralizing signs [^77]
+Exposure
+Remove all clothing [80][^89]77][
+Full body examination [80]77][
+Log roll to examine back [80][^89]77][
+Prevent hypothermia [80][^89]:77][
+Warm blankets
+Warmed IV fluids
+Increase room temperature
+Cover head
+Secondary Survey
+Head-to-toe examination [80][^89]77][
+SAMPLE history [80][^89]:77][
+Signs and symptoms
+Allergies
+Medications
+Past medical history
+Last meal
+Events leading to injury
+Imaging: X-rays, CT scan [ 80]77][
+Laboratory: type and screen, CBC, CMP, coagulation studies, lactate [80]77][
+--- Page 66 ---
+Trauma Triage
+Physiologic criteria [^77]:
+GCS ≤13
+SBP <90 mmHg
+Respiratory rate <10 or >29 breaths/min
+Anatomic criteria [^77]:
+Penetrating injury to head, neck, torso, extremities proximal to elbow/knee
+Flail chest
+Two or more proximal long bone fractures
+Crushed, degloved, mangled extremity
+Amputation proximal to wrist/ankle
+Pelvic fracture
+Open or depressed skull fracture
+Paralysis
+Mechanism criteria [^77]:
+Falls >20 feet
+High-speed MVC (>40 mph)
+MVC with significant intrusion
+Ejection from vehicle
+Pedestrian/bicyclist struck
+Motorcycle crash >20 mph
+Transport to trauma center if meets criteria [89]77][
+Traumatic Cardiac Arrest
+High mortality [80]77][
+Reversible causes (H's and T's) [^77]:
+Hypovolemia (most common)
+Hypoxia
+Hydrogen ion (acidosis)
+Hyper/hypokalemia
+Hypothermia
+Tension pneumothorax
+Tamponade (cardiac)
+Thrombosis (coronary or pulmonary)
+Toxins

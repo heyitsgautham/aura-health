@@ -1,0 +1,10 @@
+Cardiology Department Information
+
+Normal blood pressure is below 120/80 mmHg.
+Hypertension is diagnosed when blood pressure is consistently 130/80 or higher.
+First-line treatment for hypertension includes lifestyle changes and medications like ACE inhibitors.
+Symptoms of heart attack include chest pain, shortness of breath, and nausea.
+Cardiac arrest requires immediate CPR and defibrillation.
+Echocardiogram is used to assess heart function.
+Angioplasty is a procedure to open blocked arteries.
+Statins are used to lower cholesterol levels.

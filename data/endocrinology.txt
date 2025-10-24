@@ -1,0 +1,381 @@
+# ENDOCRINOLOGY MEDICAL KNOWLEDGE BASE
+
+
+--- Page 40 ---
+Prediabetes:
+Lifestyle Modifications
+Weight loss [87]82][
+Smoking cessation [87]82][
+Limit alcohol [87]82][
+Regular exercise [^82]
+Stress management [87]82][
+Moisturize regularly [^82]
+4. ENDOCRINOLOGY (Diabetes and Hormones)
+4.1 Diabetes Mellitus Overview
+Definition
+Group of metabolic diseases characterized by hyperglycemia [20][21][22]
+Results from defects in insulin secretion, insulin action, or both [20][22]
+Chronic complications affect multiple organ systems [21][22]
+Diagnostic Criteria (Any One of the Following)
+Fasting plasma glucose ≥126 mg/dL (≥7.0 mmol/L) [20][21][22]
+Fasting: no caloric intake for ≥8 hours
+2-hour plasma glucose ≥200 mg/dL (≥11.1 mmol/L) during OGTT [20][21][22]
+75 g oral glucose load
+HbA1c ≥6.5% (≥48 mmol/mol) [20][21][22]
+Standardized assay
+Random plasma glucose ≥200 mg/dL (≥11.1 mmol/L) with symptoms [20][22]
+Fasting glucose 100-125 mg/dL [21][22]
+2-hour OGTT glucose 140-199 mg/dL [22]
+HbA1c 5.7-6.4% [21][22]
+Classification
+Type 1 diabetes [^76][20][21]
+Type 2 diabetes [^76][20][21][23]
+Gestational diabetes [21][23]
+Other specific types :[20][22]
+--- Page 41 ---
+Monogenic diabetes (MODY, neonatal)
+Pancreatic diseases
+Endocrinopathies
+Drug-induced
+4.2 Type 1 Diabetes
+Pathophysiology
+Autoimmune destruction of pancreatic beta cells [^76][20]
+Absolute insulin deficiency [^76][20][22]
+T-cell mediated [20]
+Genetic susceptibility: HLA-DR3, HLA-DR4 [20]
+Epidemiology
+5-10% of all diabetes [^76][20][22]
+Peak onset: childhood and adolescence [^76][20]
+Can occur at any age [^76][20]
+Incidence increasing worldwide [20]
+Clinical Features
+Classic triad [^76]:[20]
+Polyuria (frequent urination)
+Polydipsia (excessive thirst)
+Polyphagia (increased hunger)
+Weight loss despite increased appetite [^76][20]
+Fatigue [20]
+Blurred vision [20]
+Diabetic ketoacidosis at presentation (25-40%) [^76][20]
+Diagnosis
+Hyperglycemia meeting diagnostic criteria [20]
+Autoantibodies (present in 85-90%) :[20]
+Islet cell antibodies (ICA)
+Glutamic acid decarboxylase antibodies (GAD)
+Insulin autoantibodies (IAA)
+Insulinoma-associated-2 autoantibodies (IA-2)
+--- Page 42 ---
+Insulin Dosing:
+Zinc transporter 8 antibodies (ZnT8)
+Low or absent C-peptide [20]
+Treatment
+Insulin Therapy
+Essential for survival [^76][20]
+Multiple daily injections or insulin pump [^76][20]
+Basal-bolus regimen :[20]
+Long-acting basal insulin (glargine, detemir, degludec) once or twice daily
+Rapid-acting bolus insulin (lispro, aspart, glulisine) with meals
+Carbohydrate counting [^76][20]
+Insulin-to-carb ratio: individualized [20]
+Correction factor for hyperglycemia [20]
+Initial total daily dose: 0.5-1 unit/kg [20]
+50% basal, 50% bolus (divided among meals) [20]
+Adjust based on glucose monitoring [20]
+Glucose Monitoring
+Self-monitoring of blood glucose (SMBG): 4-10 times daily [^76][20]
+Continuous glucose monitoring (CGM) preferred :[20]
+Real-time glucose readings
+Alerts for hypo/hyperglycemia
+Reduces hypoglycemia
+Improves HbA1c
+Goals
+HbA1c <7% (individualize based on age, comorbidities, hypoglycemia risk) [^76][20]
+Preprandial glucose 80-130 mg/dL [20]
+Peak postprandial glucose <180 mg/dL [20]
+Time in range 70-180 mg/dL: >70% [20]
+Avoid hypoglycemia [20]
+--- Page 43 ---
+Adjunct Therapies
+Pramlintide: synthetic amylin analog [20]
+Reduces postprandial glucose excursions
+60-120 mcg subcutaneous before meals
+Metformin: may benefit overweight patients [20]
+SGLT2 inhibitors: cardiovascular and renal benefits [20]
+Advanced Technology
+Insulin pumps [^76]:[20]
+Continuous subcutaneous insulin infusion
+Allows precise basal rates and boluses
+Hybrid closed-loop systems (artificial pancreas) :[20]
+Combines insulin pump and CGM
+Automatically adjusts basal insulin
+Still requires mealtime boluses
+Fully closed-loop systems in development [20]
+Acute Complications
+Hypoglycemia
+Glucose <70 mg/dL [^76][20]
+Symptoms: shakiness, sweating, tachycardia, hunger, confusion, seizures, coma [^76][20]
+Treatment [^76]:[20]
+Conscious: 15-20 g fast-acting carbohydrate (glucose tablets, juice)
+Recheck in 15 minutes
+Repeat if still low
+Eat meal or snack
+Unconscious or unable to swallow: glucagon 1 mg IM/subcutaneous or intranasal 3 mg
+Diabetic Ketoacidosis (DKA)
+Life-threatening emergency [^76][20]
+Glucose usually >250 mg/dL [^76][20]
+Ketones in blood and urine [^76][20]
+Metabolic acidosis: pH <7.3, bicarbonate <18 mEq/L [^76][20]
+Symptoms: nausea, vomiting, abdominal pain, Kussmaul breathing, fruity breath odor, altered
+mental status [^76][20]
+--- Page 45 ---
+4.3 Type 2 Diabetes
+Pathophysiology
+Insulin resistance and relative insulin deficiency [^76][20][21][23]
+Progressive beta cell dysfunction [20][23]
+Genetic and environmental factors [20][21]
+Epidemiology
+90-95% of all diabetes [^76][20][21][22]
+37.3 million Americans have diabetes [22]
+Prevalence increasing: obesity epidemic [21][22][23]
+Affects all ages, including children [^76][20][23]
+Higher rates in certain ethnicities: African Americans, Hispanic/Latino, Native Americans, Asian
+Americans [22][23]
+Risk Factors
+Obesity: BMI ≥25 kg/m² [20][21][23]
+Physical inactivity [20][21][23]
+Family history [^76][20][21][23]
+Age ≥45 years [20][21]
+Gestational diabetes history [20][21][23]
+Polycystic ovary syndrome [20]
+Hypertension [20][21][23]
+Dyslipidemia: HDL <35 mg/dL or triglycerides >250 mg/dL [20][21]
+Cardiovascular disease [20][21]
+Prediabetes [21][22][23]
+Clinical Features
+Often asymptomatic at diagnosis [^76][20][23]
+Discovered on routine screening [^76][20]
+Gradual onset [20][23]
+Polyuria, polydipsia if hyperglycemia severe [20][23]
+Fatigue [20][23]
+Blurred vision [20][23]
+Slow wound healing [^76][23]
+Recurrent infections [^76][23]
+--- Page 46 ---
+Goals:
+Acanthosis nigricans [20]
+Screening
+All adults age ≥35 years [20]
+Any age with overweight/obesity and ≥1 risk factor [20]
+Women with gestational diabetes history: every 3 years [20]
+Prediabetes: annually [20]
+Diagnosis
+Same criteria as type 1 diabetes [20][21][22][23]
+HbA1c, fasting glucose, or OGTT [20][21][22]
+Usually do not have autoantibodies [20]
+C-peptide normal or elevated [20]
+Treatment
+HbA1c <7% for most adults [^76][20][21]
+Individualize based on age, comorbidities, life expectancy [20]
+More stringent (<6.5%) if recently diagnosed, long life expectancy, no cardiovascular disease,
+willing [20]
+Less stringent (<8%) if limited life expectancy, advanced complications, recurrent hypoglycemia
+[20]
+Lifestyle Modification
+Weight loss: 5-10% reduces HbA1c significantly [20][23]
+Medical nutrition therapy :[20][23]
+Calorie deficit for weight loss
+Carbohydrate control
+Mediterranean or DASH diet
+Limit refined carbohydrates and added sugars
+Physical activity: 150 minutes/week moderate-intensity exercise [^76][20][23]
+Smoking cessation [20][23]
+--- Page 47 ---
+Metformin (First-line):
+SGLT2 Inhibitors (Cardiovascular and Renal Benefits):
+GLP-1 Receptor Agonists (Cardiovascular Benefits):
+DPP-4 Inhibitors:
+Oral Medications
+500-2000 mg daily [^76][20][21]
+Decreases hepatic glucose production [20]
+Weight neutral [20]
+Inexpensive [20]
+Side effects: GI upset, lactic acidosis (rare) [^76][20]
+Contraindications: eGFR <30 mL/min, severe liver disease [20]
+Start at low dose, titrate gradually [20]
+Empagliflozin 10-25 mg daily [20]
+Canagliflozin 100-300 mg daily [20]
+Dapagliflozin 5-10 mg daily [20]
+Block glucose reabsorption in kidney [20]
+Weight loss, blood pressure reduction [20]
+Reduce heart failure hospitalizations, cardiovascular death, CKD progression [20]
+Side effects: genital mycotic infections, UTIs, DKA (rare), lower limb amputation (canagliflozin)
+[20]
+Benefits even in absence of diabetes for heart failure and CKD [20]
+Semaglutide 0.5-1 mg weekly subcutaneous [20]
+Dulaglutide 0.75-1.5 mg weekly subcutaneous [20]
+Liraglutide 0.6-1.8 mg daily subcutaneous [20]
+Oral semaglutide 3-14 mg daily [20]
+Enhance insulin secretion, suppress glucagon, delay gastric emptying [20]
+Weight loss [20]
+Reduce cardiovascular events [20]
+Side effects: nausea, vomiting, diarrhea, pancreatitis (rare), medullary thyroid cancer
+contraindication [20]
+Sitagliptin 100 mg daily [20]
+Linagliptin 5 mg daily [20]
+Saxagliptin 2.5-5 mg daily [20]
+Enhance incretin effect [20]
+--- Page 50 ---
+Prevention
+Weight loss if overweight [21][22][23]
+Physical activity [21][22][23]
+Healthy diet [21][22][23]
+Metformin for high-risk prediabetes [20]
+4.4 Thyroid Disorders
+Thyroid Anatomy and Physiology
+Butterfly-shaped gland in anterior neck [24][25]
+Produces thyroid hormones: T4 (thyroxine) and T3 (triiodothyronine) [24]
+Regulated by hypothalamic-pituitary-thyroid axis :[24]
+TRH (hypothalamus) → TSH (pituitary) → T4/T3 (thyroid)
+Negative feedback
+Functions: metabolism, growth, development [24]
+Hypothyroidism
+Definition
+Deficient thyroid hormone production [24][25]
+Causes
+Primary hypothyroidism (thyroid gland disorder) :[24][25]
+Hashimoto's thyroiditis (most common in iodine-sufficient areas)
+Iodine deficiency (worldwide)
+Post-thyroidectomy or radioactive iodine
+Medications: lithium, amiodarone, interferon
+Congenital
+Secondary hypothyroidism (pituitary disorder): TSH deficiency [24]
+Tertiary hypothyroidism (hypothalamic disorder): TRH deficiency [24]
+Epidemiology
+Affects 5% of population [24]
+More common in women [24][25]
+Increases with age [24]
+--- Page 51 ---
+Clinical Features
+Fatigue, lethargy [24][25]
+Cold intolerance [24][25]
+Weight gain [24][25]
+Constipation [24][25]
+Dry skin [24][25]
+Hair loss [24][25]
+Bradycardia [24]
+Hoarse voice [24]
+Delayed reflexes [24]
+Myxedema: non-pitting edema [24]
+Depression [24][25]
+Cognitive impairment [24]
+Menstrual irregularities [24]
+Infertility [24]
+Diagnosis
+Elevated TSH (primary hypothyroidism) [24][25]
+Low free T4 [24][25]
+Thyroid peroxidase antibodies (TPOAb) positive in Hashimoto's [24]
+Treatment
+Levothyroxine (synthetic T4) [24][25]
+Start 1.6 mcg/kg/day (50-100 mcg) [24]
+Lower dose in elderly or cardiac disease: 25-50 mcg [24]
+Take on empty stomach, 30-60 minutes before breakfast [24]
+Check TSH in 6-8 weeks [24][25]
+Titrate by 12.5-25 mcg increments [24]
+Goal TSH 0.5-2.5 mIU/L [24]
+Lifelong treatment [24][25]
+Absorption affected by iron, calcium, PPIs, soy [24]
+--- Page 53 ---
+Antithyroid Drugs:
+Radioactive Iodine (I-131):
+Surgery (Thyroidectomy):
+Pretibial myxedema [24]
+Diagnosis
+Low TSH [24][25]
+Elevated free T4 and/or T3 [24][25]
+TSH receptor antibodies (TRAb) positive in Graves' [24]
+Radioactive iodine uptake scan :[24]
+High uptake: Graves', toxic nodular goiter
+Low uptake: thyroiditis, exogenous thyroid hormone
+Treatment
+Methimazole 10-40 mg daily [24][25]
+First-line
+Monitor CBC, LFTs
+Side effects: agranulocytosis (rare), hepatotoxicity
+Propylthiouracil (PTU) 100-200 mg TID [24]
+Second-line (hepatotoxicity)
+Preferred in pregnancy first trimester
+Beta-blockers: propranolol 20-40 mg TID for symptom control [24][25]
+Permanent treatment for Graves' [24][25]
+Destroys thyroid tissue [24]
+Results in hypothyroidism: requires lifelong levothyroxine [24][25]
+Contraindicated in pregnancy [24]
+May worsen ophthalmopathy [24]
+Large goiter [24]
+Failed medical therapy [24]
+Pregnant women intolerant to antithyroid drugs [24]
+Suspicious nodules [24]
+Complications: hypoparathyroidism, recurrent laryngeal nerve injury [24]
+--- Page 54 ---
+Thyroid Storm
+Rare, life-threatening [24][25]
+Extreme hyperthyroidism, high fever, tachycardia, altered mental status [24][25]
+Treatment :[24][25]
+PTU or methimazole
+Beta-blocker
+Iodine (after antithyroid drug)
+Corticosteroids
+Supportive care
+5. GENERAL MEDICINE
+5.1 Hypertension
+Definition
+Systolic BP ≥130 mmHg or diastolic BP ≥80 mmHg [81][ 86][ 90]78][ 84][ 88][
+Previously defined as ≥140/90 mmHg [^86]
+Classification (ACC/AHA 2017)
+Normal: <120/<80 mmHg [90]86][
+Elevated: 120-129/<80 mmHg [90]86][
+Stage 1: 130-139 or 80-89 mmHg [90]86][
+Stage 2: ≥140 or ≥90 mmHg [90]86][
+Hypertensive crisis: >180 and/or >120 mmHg [^90]
+Epidemiology
+Affects 1.4 billion people worldwide [^84]
+116 million US adults (47%) [^90]
+Leading cause of cardiovascular disease and death [81][^84]78][
+Silent killer: many asymptomatic [^84]
+Risk Factors
+Age [ 86][^90]78][
+Obesity [86]78][
+Sedentary lifestyle [86]78][
+High sodium diet [86]78][
+--- Page 55 ---
+Excessive alcohol [86]78][
+Smoking [86][^90]78][
+Stress [^78]
+Family history [90]86][
+Chronic kidney disease [81]78][
+Diabetes [81]78][
+Sleep apnea [^78]
+Race: higher in African Americans [^86]
+Pathophysiology
+Primary (essential) hypertension: 90-95% [81][^86]78][
+Multifactorial: genetic, environmental
+Increased peripheral resistance
+Abnormal renin-angiotensin-aldosterone system
+Sympathetic nervous system overactivity
+Secondary hypertension: 5-10% [81][^88]78][
+Renal disease (most common secondary cause)
+Renal artery stenosis
+Primary hyperaldosteronism
+Pheochromocytoma
+Cushing's syndrome
+Coarctation of aorta
+Hyperthyroidism
+Hyperparathyroidism
+Medications: NSAIDs, oral contraceptives, steroids, decongestants
+Clinical Features
+Usually asymptomatic [84][ 90]78][ 86][
+Headache (early morning) [^84]
+Nosebleeds [^84]
+Irregular heartbeat [^84]
+Vision changes [^84]
+Buzzing in ears [^84]
+Severe: chest pain, confusion, fatigue, nausea [^84]
